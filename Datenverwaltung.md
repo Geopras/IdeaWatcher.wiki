@@ -1,0 +1,1 @@
+Hier werden alle Details zur Entwicklung der Datenverwaltung inklusive Datenspeicher festgehalten.
