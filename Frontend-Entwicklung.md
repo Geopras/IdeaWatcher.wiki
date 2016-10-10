@@ -1,0 +1,1 @@
+Hier werden alle Ideen und Festlegungen für das Frontend festgehalten.
