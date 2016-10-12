@@ -1,4 +1,9 @@
+getestet mit IntelliJ Ultimate 2016_2_4.
 
+Zuerst den Tomcat hier runterladen: http://tomcat.apache.org/download-90.cgi --> Binary Distributions --> Core --> je nach Betriebssystem.
+Entpacken.
+
+In IntelliJ:
 
 Menü --> File --> Settings --> Build, Excecution, Deployment --> Application Servers
 
