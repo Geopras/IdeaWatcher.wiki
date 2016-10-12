@@ -10,7 +10,7 @@ Menü --> File --> Settings --> Build, Excecution, Deployment --> Application Se
 Auf das "+" Klicken.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Backend_Tomcat-IntelliJ1.png)
 
-Tomcat-Server auswählen.
+Tomcat-Server auswählen.<br>
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Backend_Tomcat-IntelliJ2.png)
 
 Pfad auswählen, wo Tomcat entpackt liegt.
