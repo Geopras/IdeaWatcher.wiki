@@ -6,7 +6,7 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Problem
 ### +++ Noch offene Probleme +++
 
 * Hier werden alle nicht gelösten Probleme verlinkt.
-* Einfach eine neue Seite erstellen (Name: "Problem Kategorie NameDesProblems" -> Bsp: "Problem Installation Git")
+* Einfach eine neue Seite (New Page) erstellen (Name: "Problem Kategorie NameDesProblems" -> Bsp: "Problem Installation Git")
 * Sobald sie gelöst wurden, sollen sie unter dem Menüpunkt "Solved Problems" in der entsprechenden Kategorie verlinkt werden
 
 ---
