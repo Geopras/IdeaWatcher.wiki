@@ -2,6 +2,7 @@
 
 Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Probleme festhalten.
 
+[Hier findet ihr unser Lastenheft (Beschreibung des Projekts und der Anforderungen)](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Dokumente/customer_requirements_specification.pdf)
 
 ### +++ Noch offene Probleme +++
 
