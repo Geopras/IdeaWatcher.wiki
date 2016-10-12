@@ -19,5 +19,5 @@ Pfad auswählen, wo Tomcat entpackt liegt.
 So siehts fertig aus.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Backend_Tomcat-IntelliJ4.png)
 
-Zum Starten (keine Sorge, das bau ich noch aus).
+Zum Starten (keine Sorge, das bau ich noch aus).<br>
 https://www.jetbrains.com/help/idea/2016.1/run-debug-configuration-tomcat-server.html
