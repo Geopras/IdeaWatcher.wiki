@@ -14,7 +14,7 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Problem
 1. Backend
 1. DataManager
 1. Übergreifend (alle weiteren Probleme, dieses Projekt betreffend) 
-
+<br>
 
 * Sobald sie gelöst wurden, sollen sie unter dem Menüpunkt "Solved Problems" in der entsprechenden Kategorie verlinkt werden
 
