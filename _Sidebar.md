@@ -1,1 +1,1 @@
-Test
+[Forum 1](https://github.com/Geopras/IdeaWatcher/wiki/Forum-1)
