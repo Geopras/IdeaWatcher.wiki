@@ -16,7 +16,7 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Problem
   * DataManager
   * Übergreifend (alle weiteren Probleme, dieses Projekt betreffend)
 
-4. Sobald sie gelöst wurden, sollen sie unter dem Menüpunkt "Solved Problems" in der entsprechenden Kategorie verlinkt werden
+4. Sobald sie gelöst wurden, sollen sie unter dem Menüpunkt "Solved Problems" in der entsprechenden Kategorie verlinkt und dann hier gelöscht werden.
 
 ---
 1. [Dies ist ein Beispielproblem](https://github.com/Geopras/IdeaWatcher/wiki/Problem-Backend-Beispiel)
