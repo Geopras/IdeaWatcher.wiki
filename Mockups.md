@@ -1,0 +1,4 @@
+* Hauptseite
+* Profilseite
+* Ideenseite
+* Loginseite
