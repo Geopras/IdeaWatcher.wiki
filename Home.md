@@ -6,7 +6,9 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Problem
 ### +++ Noch offene Probleme +++
 
 1. Hier werden alle nicht gelösten Probleme verlinkt.
-2. Einfach eine neue Seite (New Page) erstellen (Name: "Problem *Kategorie* *NameDesProblems*" -> Bsp: "Problem Technik Git")
+2. Einfach eine neue Seite (New Page) erstellen 
+  * Name: "Problem *Kategorie* *NameDesProblems*"
+  * Bsp für Seitenname: "Problem Technik Git")
 3. Mögliche Kategorien: 
   * Technik (alles was die Installation und Verwendung von Tools betrifft)
   * Frontend
