@@ -8,7 +8,7 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Problem
 1. Hier werden alle nicht gelösten Probleme verlinkt.
 2. Einfach eine neue Seite (New Page) erstellen (Name: "Problem Kategorie NameDesProblems" -> Bsp: "Problem Installation Git")
 3. Mögliche Kategorien: 
-..* Technische Probleme (alles was die Installation und Verwendung von Tools betrifft)
+  * Technische Probleme (alles was die Installation und Verwendung von Tools betrifft)
 1. 1. Frontend
 1. 1. Backend
 1. 1. DataManager
