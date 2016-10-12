@@ -1,1 +1,1 @@
-Lizenzauswahl
+* [Hellers Projektvorgaben](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Dokumente/Notizen%20Heller%20Projekt.pdf)
