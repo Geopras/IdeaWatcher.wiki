@@ -9,12 +9,12 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen, Details und Problem
 2. Einfach eine neue Seite (New Page) erstellen (Name: "Problem Kategorie NameDesProblems" -> Bsp: "Problem Installation Git")
 3. Mögliche Kategorien: 
   * Technische Probleme (alles was die Installation und Verwendung von Tools betrifft)
-1. 1. Frontend
-1. 1. Backend
-1. 1. DataManager
-1. 1. Übergreifend (alle weiteren Probleme, dieses Projekt betreffend)<br>
+  * Frontend
+  * Backend
+  * DataManager
+  * Übergreifend (alle weiteren Probleme, dieses Projekt betreffend)
 
-* Sobald sie gelöst wurden, sollen sie unter dem Menüpunkt "Solved Problems" in der entsprechenden Kategorie verlinkt werden
+4. Sobald sie gelöst wurden, sollen sie unter dem Menüpunkt "Solved Problems" in der entsprechenden Kategorie verlinkt werden
 
 ---
 1. [Dies ist ein Beispielproblem](https://github.com/Geopras/IdeaWatcher/wiki/Problem-Backend-Beispiel)
