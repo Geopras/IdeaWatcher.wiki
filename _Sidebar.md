@@ -3,4 +3,4 @@
 * [Backend](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Entwicklung)
 * [DataManager](https://github.com/Geopras/IdeaWatcher/wiki/Datenverwaltung)
 * [Presentation](https://github.com/Geopras/IdeaWatcher/wiki/Pr%C3%A4sentation)
-* [Problems](https://github.com/Geopras/IdeaWatcher/wiki/Probleme)
+* [Solved Problems](https://github.com/Geopras/IdeaWatcher/wiki/Probleme)
