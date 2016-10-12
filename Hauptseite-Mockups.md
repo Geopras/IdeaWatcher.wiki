@@ -1,5 +1,5 @@
 Mockups:
-* Hauptseite
+* Hauptansicht
 * Idee  
 * Profil
 * Registrierung
