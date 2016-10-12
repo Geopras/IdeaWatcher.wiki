@@ -1,5 +1,7 @@
+### Kategorien
+
 * [Installation](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Installation)
 * [Backend](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Backend)
-* Frontend
+* [Frontend](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Frontend)
 * DataManager
 * Übergreifend
