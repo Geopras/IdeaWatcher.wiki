@@ -1,6 +1,6 @@
 ### Kategorien
 
-* [Technik](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Installation)
+* [Technik](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Technik)
 * [Backend](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Backend)
 * [Frontend](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-Frontend)
 * [DataManager](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme-DataManager)
