@@ -1,6 +1,3 @@
-Dies ist ein Beispielproblem.
-
----
 Problembeschreibung
 
 ---
