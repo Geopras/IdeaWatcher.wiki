@@ -4,3 +4,5 @@ Dies ist unsere Dokumentationsseite, auf der wir alle Ideen und Details festhalt
 
 
 ### +++ Noch nicht geklärte Probleme +++
+
+1. [Dies ist ein Beispielproblem](https://github.com/Geopras/IdeaWatcher/wiki/Problem-Backend-Beispiel)
