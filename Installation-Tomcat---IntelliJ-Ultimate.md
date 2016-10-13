@@ -19,11 +19,22 @@ Pfad auswählen, wo Tomcat entpackt liegt.
 So siehts fertig aus.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
 
-Zum Starten (keine Sorge, das bau ich noch aus).<br>
-https://www.jetbrains.com/help/idea/2016.1/run-debug-configuration-tomcat-server.html
+Zum Starten des Servers muss eine Run Configuration für den Server angelegt werden.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ5.png)
+
+Dann auf das "+" Klicken.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ6.png)
+
+Anschließend wieder den TomcatServer wählen.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ7.png)
+
+Einen Namen eingeben. Die restlichen Einstellungen habe ich erstmal so gelassen, weil ich nicht weiß, welchen Einfluss das auf das Projekt haben wird.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ8.png)
+
+Und wenn die Konfiguration gespeichert ist, dann öffnet sich unten eine Leiste. Dort auf den grünen Pfeil drücken um den Server zu starten.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ9.png)
+
+Und dann sollte folgende Meldung kommen.
 ![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ10.png)
+
+https://www.jetbrains.com/help/idea/2016.1/run-debug-configuration-tomcat-server.html
