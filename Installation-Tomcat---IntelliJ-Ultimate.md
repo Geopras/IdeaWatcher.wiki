@@ -21,3 +21,9 @@ So siehts fertig aus.
 
 Zum Starten (keine Sorge, das bau ich noch aus).<br>
 https://www.jetbrains.com/help/idea/2016.1/run-debug-configuration-tomcat-server.html
+![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
+![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
+![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
+![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
+![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
+![](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/Tomcat/Backend_Tomcat-IntelliJ4.png)
