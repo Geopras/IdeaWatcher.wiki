@@ -10,8 +10,8 @@ Menüpunkte
 	* neu
 * Kategorien
 	* Liste aller Ideenkategorien
-* Suche
-	* Schnellsuche
+* Suche (Lupe)
+	* Schnellsuche (Eingabefeld)
 	* Detailsuche
 
 * Profil => Torso ganz rechts (Zustand nicht angemeldet)
