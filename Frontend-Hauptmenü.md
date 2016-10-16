@@ -2,23 +2,23 @@ Menüpunkte
 
 
 * Ideen
-	* * beste
-	> im kommen
-	> neu
+	* beste
+	* im kommen
+	* neu
 * Kategorien
-	> Liste aller Ideenkategorien
+	* Liste aller Ideenkategorien
 * Suche
-	> Schnellsuche
-	> Detailsuche
+	* Schnellsuche
+	* Detailsuche
 
 * Profil => Torso ganz rechts (Zustand nicht angemeldet)
-	> Anmelden
-	> Registrieren
+	* Anmelden
+	* Registrieren
 * Profil => Torso ganz rechts (Zustand angemeldet)
-	> "Angemeldet als Hans Wurst" (nur Info ohne Link)
+	* "Angemeldet als Hans Wurst" (nur Info ohne Link)
 	----------------------------
-	> dein Profil (bearbeiten)
-	> deine Ideen	
-	> Profil löschen
-	> Einstellungen
-	> Ausloggen
+	* dein Profil (bearbeiten)
+	* deine Ideen	
+	* Profil löschen
+	* Einstellungen
+	* Ausloggen
