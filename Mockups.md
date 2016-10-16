@@ -1,13 +1,21 @@
+### Logo
+![Logo](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/logo.jpg)
+
 ### Hauptseite
 ![Mockup Hauptseite Container](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/hauptseite%20container.jpg)
 
 ### Menüansicht
+[Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
+
 ![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/hauptmenue.jpeg)
 
 ### Ideedetailsansicht
 
 ### Profilansicht
 ![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup profil.jpeg)
+
+### Meine Ideen
+![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup meine ideen.jpeg)
 
 ### Registrierungsansicht
 
