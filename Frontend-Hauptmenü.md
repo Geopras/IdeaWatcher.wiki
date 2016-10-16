@@ -15,8 +15,8 @@ Menüpunkte
 	* Anmelden
 	* Registrieren
 * Profil => Torso ganz rechts (Zustand angemeldet)
-	* "Angemeldet als Hans Wurst" (nur Info ohne Link)
-	----------------------------
+	* Angemeldet als Hans Wurst (nur Info ohne Link)
+	* ----------------------------
 	* dein Profil (bearbeiten)
 	* deine Ideen	
 	* Profil löschen
