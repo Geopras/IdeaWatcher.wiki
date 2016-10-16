@@ -1,5 +1,3 @@
-![Hauptmenue Bild](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/hauptmenue.jpeg)
-
 Stil: klassisches Aufklappmenü beim hovern
 * [So wie das Untermenü auf dieser Seite](https://themeforest.net/item/flatsome-multipurpose-responsive-woocommerce-theme/5484319?clickthrough_id=811339684&redirect_back=true&ref=fab4real)
 
@@ -27,3 +25,5 @@ Menüpunkte
 	* Profil löschen
 	* Einstellungen
 	* Ausloggen
+
+![Hauptmenue Bild](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/hauptmenue.jpeg)
