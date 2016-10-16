@@ -17,6 +17,9 @@
 ### Meine Ideen
 ![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup meine ideen.jpeg)
 
+### Neue Idee erstellen
+![Mockup Neue Idee erstellen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup neue idee erstellen.jpeg)
+
 ### Registrierungsansicht
 ![Mockup Sign Up](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg)
 
