@@ -3,11 +3,10 @@ Stil: klassisches Aufklappmenü beim hovern
 
 Menüpunkte
 
-
-* Ideen
-	* beste
-	* im kommen
-	* neu
+* Logo (zurück zur Hauptseite)
+* Hot (als Selektion - wenn gewählt, grau hinterlegt)
+* Trending (als Selektion - wenn gewählt, grau hinterlegt)
+* Fresh (als Selektion - wenn gewählt, grau hinterlegt)
 * Kategorien
 	* Liste aller Ideenkategorien
 * Suche (Lupe)
