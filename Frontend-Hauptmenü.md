@@ -18,7 +18,8 @@ Menüpunkte
 	* Angemeldet als Hans Wurst (nur Info ohne Link)
 	* ----------------------------
 	* dein Profil (bearbeiten)
-	* deine Ideen	
+	* deine Ideen
+	* followed Ideas (keine Ahnung wie man das in deutsch schreiben soll ^^)
 	* Profil löschen
 	* Einstellungen
 	* Ausloggen
