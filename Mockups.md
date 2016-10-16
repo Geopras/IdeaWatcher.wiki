@@ -18,6 +18,7 @@
 ![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup meine ideen.jpeg)
 
 ### Registrierungsansicht
+![Mockup Sign Up](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg)
 
 ### Loginansicht
-
+![Mockup Login](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup login.jpg)
