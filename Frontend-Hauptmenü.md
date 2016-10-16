@@ -19,8 +19,8 @@ Menüpunkte
 * Profil => Torso ganz rechts (Zustand angemeldet)
 	* Angemeldet als Hans Wurst (nur Info ohne Link)
 	* ----------------------------
-	* dein Profil (bearbeiten)
-	* deine Ideen
+	* mein Profil (bearbeiten)
+	* meine Ideen
 	* followed Ideas (keine Ahnung wie man das in deutsch schreiben soll ^^)
 	* Profil löschen
 	* Einstellungen
