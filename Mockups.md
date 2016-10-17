@@ -1,5 +1,5 @@
 ### Logo
-![Logo](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/logo.jpeg)
+![Logo](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup logo.jpg)
 
 ### Hauptseite
 ![Mockup Hauptseite Container](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/hauptseite%20container.jpg)
@@ -7,7 +7,7 @@
 ### Menüansicht
 [Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
 
-![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/hauptmenue.jpeg)
+![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup hauptmenue.jpg)
 
 ### Ideedetailsansicht
 
