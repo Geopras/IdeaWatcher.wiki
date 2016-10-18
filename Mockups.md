@@ -16,6 +16,7 @@
 
 ### Meine Ideen
 ![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup meine ideen.jpeg)
+* unfollow button hinzufügen
 
 ### Neue Idee erstellen
 ![Mockup Neue Idee erstellen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup neue idee erstellen.jpeg)
