@@ -19,6 +19,7 @@
 
 ### Neue Idee erstellen
 ![Mockup Neue Idee erstellen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup neue idee erstellen.jpeg)
+* nur ein Beschreibungs-Textfeld -> kein short / long text -> Text wird auf der Hauptseite automatisch abgeschnitten und mit ... versehen
 
 ### Registrierungsansicht
 ![Mockup Sign Up](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg)
