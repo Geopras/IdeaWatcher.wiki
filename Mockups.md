@@ -23,6 +23,7 @@
 
 ### Registrierungsansicht
 ![Mockup Sign Up](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg)
+* zweite Textbox für Passwortprüfung
 
 ### Loginansicht
 ![Mockup Login](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup login.jpg)
