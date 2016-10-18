@@ -11,7 +11,7 @@ Menüpunkte
 	* Liste aller Ideenkategorien
 * Suche (Lupe)
 	* Schnellsuche (Eingabefeld)
-	* Detailsuche
+	* Detailsuche (optional)
 
 * Profil => Torso ganz rechts (Zustand nicht angemeldet)
 	* Anmelden
