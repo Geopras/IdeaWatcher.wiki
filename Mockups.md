@@ -7,6 +7,8 @@
 ### Menüansicht
 [Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
 
+* Advanced Search optional
+
 ![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup hauptmenue.jpeg)
 
 ### Ideedetailsansicht
