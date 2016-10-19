@@ -26,8 +26,8 @@
 * nur ein Beschreibungs-Textfeld -> kein short / long text -> Text wird auf der Hauptseite automatisch abgeschnitten und mit ... versehen
 
 ### Registrierungsansicht
-<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg" width="300" align="center">
+<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg" width="300">
 * zweite Textbox für Passwortprüfung
 
 ### Loginansicht
-<img src="<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign in.jpg" width="300" align="center">
+<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign in.jpg" width="300">
