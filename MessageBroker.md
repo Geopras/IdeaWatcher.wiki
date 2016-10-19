@@ -18,5 +18,5 @@ Methode wird ausgeführt.
 
 Aufbau MessageBroker: --> Liste<br>
 ["loginResponse"
-* ->[ID des Subscribers, Methode, die aufgerufen wird]
-* ->[ID des Subscribers, Methode, die aufgerufen wird]
+* ->[ID des Subscribers, Methode, die aufgerufen werden soll]
+* ->[ID des Subscribers, Methode, die aufgerufen werden soll]
