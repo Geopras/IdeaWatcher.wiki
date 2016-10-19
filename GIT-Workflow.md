@@ -1,6 +1,7 @@
 Ziel: 
 * In der Entwicklungsphase innerhalb eines Sprints soll nur im **dev**-Branch gearbeitet werden
-* Sobald eine Aufgabe fertig und erfolgreich getestet ist, wird sie in den **master**-Branch übernommen
+* Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
+* Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
 
 Mit folgenden GIT-Befehlen kann dies erreicht werden:
 * Zuerst in den **dev**-Branch wechseln:
@@ -13,7 +14,7 @@ Mit folgenden GIT-Befehlen kann dies erreicht werden:
   * `git commit`
 * und in das GitHub-Repo gepusht:
   * `git push`
-
+* sobald 
 `git rebase nameDesZweiges` --> unsere Änderungen werden mit dem Master abgeglichen<br>
 `git commit`<br>
 `git push`<br>
