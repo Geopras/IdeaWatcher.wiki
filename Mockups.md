@@ -22,6 +22,9 @@
 ### Ideedetailsansicht
 ![mockup idee detailansicht](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup idee detailansicht.jpeg)
 
+* Zeige nur bestimmte Anzahl Kommentare an
+* Button: "weitere Kommentare anzeigen"
+
 ### Meine Ideen
 ![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup meine ideen.jpeg)
 
