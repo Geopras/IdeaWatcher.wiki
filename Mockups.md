@@ -15,7 +15,7 @@
 * [http://www.ba-leipzig.de/service/impressum.html](http://www.ba-leipzig.de/service/impressum.html)
 
 ### Menüansicht
-[Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
+* [Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
 
 ![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup hauptmenue.jpeg)
 
