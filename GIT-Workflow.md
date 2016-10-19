@@ -27,6 +27,14 @@
 *Wenn etwas testweise ausprobiert werden soll:*
 * in einen lokalen **test**-Branch wechseln:
   * `git checkout -b test`
-* wenn Änderungen aus dem **test**-Branch in den **dev**-Branch übernommen werden sollen, dann abgleichen:
+* **test**-Branch mit **dev**-Branch abgleichen:
   * `git rebase dev`
+* Änderungen dort einchecken:
+  * `git commit`
+* wenn Änderungen aus dem **test**-Branch in den **dev**-Branch übernommen werden sollen, dann in **dev**-Branch wechseln:
+  * `git checkout dev`
+* und den **dev**-Branch mit dem **test**-Branch abgleichen:
+  * `git rebase test`
+* und auf GitHub pushen:
+  * `git push`
 
