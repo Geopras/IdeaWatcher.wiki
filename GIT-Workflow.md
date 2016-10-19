@@ -19,7 +19,7 @@
 *Sobald die Änderungen vom __dev__-Branch in den __master__-Branch übernommen werden sollen:*
 * erst in den **master**-Branch wechseln:
   * `git checkout -b master`
-* dann den **master**-Branch mit dem **dev**-Branch abgleichen (damit 
+* dann den **master**-Branch mit dem **dev**-Branch abgleichen
   * `git rebase dev`
 * und den aktualisierten **master**-Branch in das GitHub-Repo pushen:
   * `git push`
