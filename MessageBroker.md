@@ -20,3 +20,7 @@ Aufbau MessageBroker: --> Liste<br>
 ["loginResponse"
 * ->[ID des Subscribers, Methode, die aufgerufen werden soll]
 * ->[ID des Subscribers, Methode, die aufgerufen werden soll]
+
+Wir wollen, dass sich alle unsere Views beim Aufbau der Internetseite beim MessageBroker registrieren.
+
+Navigation funktioniert auch auf Basis des MessageBrokers --> Menüklick schickt Nachricht an publish vom MessageBroker --> dieser generiert Nachricht, dass bestimmte Seite gezeigt werden soll und Nachricht, dass auslösende View nicht mehr angezeigt wird
