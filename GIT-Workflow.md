@@ -1,9 +1,9 @@
-Ziel: 
+*Ziel:* 
 * In der Entwicklungsphase innerhalb eines Sprints soll nur im **dev**-Branch gearbeitet werden
 * Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
 * Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
 
-__Mit folgenden GIT-Befehlen kann dies erreicht werden:__
+*Mit folgenden GIT-Befehlen kann dies erreicht werden:*
 * zuerst in den **dev**-Branch wechseln:
   * `git checkout -b dev`
 * mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
