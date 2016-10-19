@@ -15,11 +15,14 @@
 ### Ideedetailsansicht
 ![mockup idee detailansicht](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup idee detailansicht.jpeg)
 
-### Profilansicht
-![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup profil.jpeg)
-
 ### Meine Ideen
 ![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup meine ideen.jpeg)
+
+### Ideen denen ich folge
+![Mockup Meine Ideen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup followed ideas.jpeg)
+
+### Profilansicht
+![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup profil.jpeg)
 
 ### Neue Idee erstellen
 <img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup%20neue%20idee%20erstellen.jpeg" width="500">
