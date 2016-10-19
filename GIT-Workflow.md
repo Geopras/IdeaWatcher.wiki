@@ -3,10 +3,10 @@ Ziel:
 * Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
 * Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
 
-Mit folgenden GIT-Befehlen kann dies erreicht werden:
-* Zuerst in den **dev**-Branch wechseln:
+_Mit folgenden GIT-Befehlen kann dies erreicht werden:_
+* zuerst in den **dev**-Branch wechseln:
   * `git checkout -b dev`
-* Mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
+* mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
   * `git branch`
 * den aktuellen Stand vom **dev**-Branch ziehen (immer bevor wieder gearbeitet wird!):
   * `git pull`
