@@ -8,11 +8,9 @@ Ich würde Vorschlagen LESS(http://lesscss.org/) zu verwenden. LESS ist eine erw
 
 Die Reihenfolge der Schritte könnte folgender Weise aussehen:
 * Viele LESS Dateien zu einer großen verschmelzen
-  * node> `node .\node_modules\gulp\bin\gulp.js jsTransform`
-* LESS in CSS umformen
-  * node> `node .\node_modules\gulp\bin\gulp.js less`
-* CSS minifizieren
-  * node> `node .\node_modules\gulp\bin\gulp.js minicss`
+  * PfadZumNodeOrdner> `node .\node_modules\gulp\bin\gulp.js jsTransform`
+* LESS in CSS konvertieren und CSS minifizieren
+  * PfadZumNodeOrdner> `node .\node_modules\gulp\bin\gulp.js minicss`
 
 
 **JS**
