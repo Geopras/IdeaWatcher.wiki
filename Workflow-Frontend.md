@@ -6,7 +6,7 @@ in Abhängigkeit der Komplexität des Projektes werden die einzelnen Views auf u
 **CSS**:
 Ich würde Vorschlagen LESS(http://lesscss.org/) zu verwenden. LESS ist eine erweiterung zu CSS, in dem z.B. Variablen  verwendet werden können und viele interessante Spielereien möglich sind. Ich weiß, in kommenden Standards ist das auch in CSS möglich, aber momentan Unterstützt die Windows Welt das weder im IE noch in EDGE, daher müssen wir da noch ausweichen(http://caniuse.com/#feat=css-variables)
 
-Die Reihenfolge der Schritte könnte folgender Weise aussehen:
+Die Reihenfolge der Schritte könnte folgender Weise aussehen (wenn GULP nur lokal installiert):
 * Viele LESS Dateien zu einer großen verschmelzen
   * Pfad/Zum/Node/Ordner> `node .\node_modules\gulp\bin\gulp.js jsTransform`
 * LESS in CSS konvertieren und CSS minifizieren
