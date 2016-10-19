@@ -13,6 +13,7 @@
 ![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup hauptmenue.jpeg)
 
 ### Ideedetailsansicht
+![mockup idee detailansicht](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup idee detailansicht.jpeg)
 
 ### Profilansicht
 ![Mockup Menue](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup profil.jpeg)
