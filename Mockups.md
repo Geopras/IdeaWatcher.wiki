@@ -8,7 +8,7 @@
   => es werden nur jeweils andere Ideen geladen und angezeigt
 
 ### Fusszeile
-<img src="https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup fusszeile" width="500">
+<img src="https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup fusszeile.jpg" width="500">
 
 ### Impressum
 * da würde ich sagen, machen wir es einfach so ähnlich, wie die BA
