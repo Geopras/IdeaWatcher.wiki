@@ -3,7 +3,7 @@
 * Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
 * Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
 * Wenn testweise Dinge ausprobiert werden sollen, dann soll dies in einem **lokalen test**-Branch geschehen, der jedoch  auf GitHub **nicht gepusht** wird
-* **dev**- und **master**-Branch können auf GitHub zum einen in der "Code"-Ansicht ausgewählt werden und zum anderen in der "Graphs"-Ansicht unter dem Menüpunkt "Network" vom Verzweigungsverlauf angesehen werden 
+* **dev**- und **master**-Branch können auf GitHub zum einen in der "Code"-Ansicht ausgewählt und zum anderen in der "Graphs"-Ansicht unter dem Menüpunkt "Network" vom Verzweigungsverlauf angesehen werden 
 
 *Mit folgenden GIT-Befehlen kann im __dev__-Branch gearbeitet werden:*
 * zuerst in den **dev**-Branch wechseln:
