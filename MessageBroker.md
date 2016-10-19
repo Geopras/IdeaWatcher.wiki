@@ -17,8 +17,9 @@ Wir haben ein Login-Modul, welches aus einem Controller, einer View und einem Mo
 
 Wir füllen die Felder der Login_view aus und drücken den Anmeldeknopf. Im Controller gibt es einen EventListener, der reagiert, wenn in der View ein Event ausgelöst wird. Die Daten der View werden dabei übergeben.
 
-LContr. sendet DAten an Model (synchrone Methode) --> Model macht request draus --> sendet zurück an Controller. Controller ruft Publish am MB auf mit der Nachricht.
-Flo nutzt Bibliothek am LContr., welche zuständig ist, die Nachricht an Websocket Modul zu schicken --> das ist mit dem Backend verbunden und empfängt dessen Nachricht. Jetzt muss Nachricht an loginModul weiterverschickt werden. Dazu schickt das WS Modul die Nachricht an den MessageBroker (publish Methode) --> dieser schaut nach, wer sich am MessageBroker für diesen Nachrichtentyp angemeldet hat und schickt die Nachricht nacheinander an alle diese.
+Der Login_Controller sendet Daten an das Login_Model (als synchrone Methode). Dieses macht daraus einen so genannten "Request" und sendet diesen zurück an den Controller. Der Controller ruft die publish()-Methode am MessageBroker auf und übergibt den Request als Nachricht.
+
+Stattdessen benutzt Flo eine Bibliothek am LoginController, welche die Nachricht an ein Websocket Modul schickt. Dieses ist direkt mit dem Backend verbunden und schickt den Request dorthin. Das Backend antwortet durch eine "Response". Diese muss vom Websocket Modul an  Jetzt muss Nachricht an loginModul weiterverschickt werden. Dazu schickt das WS Modul die Nachricht an den MessageBroker (publish Methode) --> dieser schaut nach, wer sich am MessageBroker für diesen Nachrichtentyp angemeldet hat und schickt die Nachricht nacheinander an alle diese.
 Controller bekommt Nachricht mit der Methode, mit der er sich für den Nachrichtentyp registiert hatte --> 
 Methode wird ausgeführt.
 
