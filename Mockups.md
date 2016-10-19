@@ -22,12 +22,12 @@
 * unfollow button hinzufügen
 
 ### Neue Idee erstellen
-![Mockup Neue Idee erstellen](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup%20neue%20idee%20erstellen.jpeg)
+<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup%20neue%20idee%20erstellen.jpeg" width="500">
 * nur ein Beschreibungs-Textfeld -> kein short / long text -> Text wird auf der Hauptseite automatisch abgeschnitten und mit ... versehen
 
 ### Registrierungsansicht
-![Mockup Sign Up](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg)
+<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg" width="500">
 * zweite Textbox für Passwortprüfung
 
 ### Loginansicht
-![Mockup Login](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup login.jpg)
+<img src="<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign up.jpg" width="500">" width="500">
