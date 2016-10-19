@@ -11,7 +11,7 @@ Der MessageBroker ist vergleichbar mit einer Poststelle, er hat einen Eingang un
 
 Wir können den MessageBroker zum Beispiel für den Datenaustausch zwischen Backend und Frontend nutzen.
 
-Fallbeispiel: Use Case Login
+### Fallbeispiel: Use Case Login
 
 Wir haben ein Login-Modul, welches aus einem Controller, einer View und einem Model besteht. Im LoginController steckt auch Business-Logik. Diese definiert, was passieren soll, wenn eine Nachricht vom MessageBroker eingeht.
 
@@ -19,15 +19,14 @@ Wir füllen die Felder der Login_view aus und drücken den Anmeldeknopf. Im Cont
 
 Der Login_Controller sendet Daten an das Login_Model (als synchrone Methode). Dieses macht daraus einen so genannten "Request" und sendet diesen zurück an den Controller. Der Controller ruft die publish()-Methode am MessageBroker auf und übergibt den Request als Nachricht.
 
-Stattdessen benutzt Flo eine Bibliothek am LoginController, welche die Nachricht an ein Websocket Modul schickt. Dieses ist direkt mit dem Backend verbunden und schickt den Request dorthin. Das Backend antwortet durch eine "Response". Diese muss vom Websocket Modul an  Jetzt muss Nachricht an loginModul weiterverschickt werden. Dazu schickt das WS Modul die Nachricht an den MessageBroker (publish Methode) --> dieser schaut nach, wer sich am MessageBroker für diesen Nachrichtentyp angemeldet hat und schickt die Nachricht nacheinander an alle diese.
-Controller bekommt Nachricht mit der Methode, mit der er sich für den Nachrichtentyp registiert hatte --> 
-Methode wird ausgeführt.
+Stattdessen benutzt Flo eine Bibliothek am LoginController, welche die Nachricht an ein Websocket Modul schickt. Dieses ist direkt mit dem Backend verbunden und schickt den Request dorthin. Das Backend antwortet durch eine "LoginResponse". Diese muss vom Websocket Modul an das LoginModul weitergeleitet werden. Dazu ruft das WebSocket Modul die publish()-Methode am MessageBroker auf und übergibt die Antwort vom Backend. Der MessageBroker prüft, wer sich für den Nachrichtentyp "LoginResponse" registriert hat und informiert nacheinander alle Subscribers. Der LoginController ist ein solcher Subscriber. Der MessageBroker ruft die CallbackMethode am LoginController auf, also die Methode mit der der LoginController sich am MessageBroker registriert hat. Diese Methode wird ausgeführt und bewirkt eine entsprechende Reaktion der Login_view.
 
-Aufbau MessageBroker: --> Liste<br>
+Der MessageBroker verfügt über eine Liste der Subscriber. Diese könnte zum Beispiel so aussehen:<br>
 ["loginResponse"
-* ->[ID des Subscribers, Methode, die aufgerufen werden soll]
-* ->[ID des Subscribers, Methode, die aufgerufen werden soll]
+* ->[ID des ersten Subscribers, CallbackMethode]
+* ->[ID des zweiten Subscribers, CallbackMethode]
 
-Wir wollen, dass sich alle unsere Views beim Aufbau der Internetseite beim MessageBroker registrieren.
+Unsere Navigation funktioniert auch auf Basis eines MessageBrokers. Beim Klick auf ein Menüelement wird eine Nachricht an die publish()-Methode vom MessageBroker geschickt. Dieser generiert die Nachricht, dass eine bestimmte View angezeigt werden soll. Zudem sendet sie eine Nachricht an die View, die beim Menüklick angezeigt wurde und diese wird ausgeblendet.
 
-Navigation funktioniert auch auf Basis des MessageBrokers --> Menüklick schickt Nachricht an publish vom MessageBroker --> dieser generiert Nachricht, dass bestimmte Seite gezeigt werden soll und Nachricht, dass auslösende View nicht mehr angezeigt wird
+### Sollen sich unsere Views statisch oder dynamisch am MessageBroker registrieren?<br>
+Wir wollen, dass sich alle unsere Views beim Aufbau der Internetseite am MessageBroker registrieren.
