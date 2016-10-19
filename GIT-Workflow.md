@@ -10,7 +10,7 @@
   * `git checkout -b dev`
 * mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
   * `git branch`
-* den aktuellen Stand vom **dev**-Branch ziehen (immer bevor wieder gearbeitet wird!):
+* den aktuellen Stand vom GitHub-Repository ziehen (immer bevor wieder gearbeitet wird!):
   * `git pull`
 * Änderungen werden daraufhin eingecheckt:
   * `git commit`
