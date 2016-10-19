@@ -30,4 +30,4 @@
 * zweite Textbox für Passwortprüfung
 
 ### Loginansicht
-<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup sign in.jpg" width="300">
+<img src="https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup login.jpg" width="300">
