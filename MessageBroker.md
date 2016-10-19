@@ -15,3 +15,8 @@ LContr. sendet DAten an Model (synchrone Methode) --> Model macht request draus 
 Flo nutzt Bibliothek am LContr., welche zuständig ist, die Nachricht an Websocket Modul zu schicken --> das ist mit dem Backend verbunden und empfängt dessen Nachricht. Jetzt muss Nachricht an loginModul weiterverschickt werden. Dazu schickt das WS Modul die Nachricht an den MessageBroker (publish Methode) --> dieser schaut nach, wer sich am MessageBroker für diesen Nachrichtentyp angemeldet hat und schickt die Nachricht nacheinander an alle diese.
 Controller bekommt Nachricht mit der Methode, mit der er sich für den Nachrichtentyp registiert hatte --> 
 Methode wird ausgeführt.
+
+Aufbau MessageBroker: --> Liste
+["loginResponse"
+* ->[ID des Subscribers, Methode, die aufgerufen wird]
+* ->[ID des Subscribers, Methode, die aufgerufen wird]
