@@ -1,5 +1,4 @@
-### Flo erklärt uns den MessageBroker<br>
-Warum brauchen wir einen Messagebroker?
+### Warum brauchen wir einen Messagebroker?
 * Entwurfsmuster, wie der Nachrichtenaustausch zwischen unabhängigen Modulen laufen kann
 * strukturiert Austausch von Daten zwischen Modulen
 * definiert Schnittstellen
