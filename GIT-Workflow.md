@@ -3,7 +3,7 @@
 * Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
 * Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
 
-*Mit folgenden GIT-Befehlen kann im dev-Zweig gearbeitet werden:*
+*Mit folgenden GIT-Befehlen kann im __dev__-Branch gearbeitet werden:*
 * zuerst in den **dev**-Branch wechseln:
   * `git checkout -b dev`
 * mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
@@ -15,7 +15,7 @@
 * und in das GitHub-Repo gepusht:
   * `git push`
 
-*Sobald die Änderungen vom dev-Branch in den **master**-Branch übernommen werden sollen:*
+*Sobald die Änderungen vom dev-Branch in den __master__-Branch übernommen werden sollen:*
 * erst in den **master**-Branch wechseln:
   * `git checkout -b master`
 * dann den **master**-Branch mit dem **dev**-Branch abgleichen:
