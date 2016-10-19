@@ -1,8 +1,9 @@
-*Ziel:* 
+*Wichtige Hinweise:* 
 * In der Entwicklungsphase innerhalb eines Sprints soll nur im **dev**-Branch gearbeitet werden
 * Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
 * Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
 * Wenn testweise Dinge ausprobiert werden sollen, dann soll dies in einem lokalen **test**-Branch geschehen, der jedoch nicht auf GitHub gepusht werden soll
+* **dev**- und **master**-Branch können auf GitHub zum einen in der "Code"-Ansicht ausgewählt werden und zum anderen in der "Graphs"-Ansicht unter "Branches
 
 *Mit folgenden GIT-Befehlen kann im __dev__-Branch gearbeitet werden:*
 * zuerst in den **dev**-Branch wechseln:
