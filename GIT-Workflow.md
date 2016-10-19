@@ -2,8 +2,11 @@ Ziel:
 * In der Entwicklungsphase innerhalb eines Sprints soll nur im **dev**-Branch gearbeitet werden
 * Sobald eine Aufgabe fertig und erfolgreich getestet ist, wird sie in den **master**-Branch übernommen
 
-`git checkout -b nameDesZweiges` --> wir erstellen uns einen Branch<br>
-`git branch` --> aktueller Zweig ist grün markiert<br>
+Mit folgenden GIT-Befehlen kann dies erreicht werden:
+* Zuerst in den **dev**-Branch wechseln:
+  * `git checkout -b dev`
+* Mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
+  * `git branch`
 
 zum Pushen:<br>
 Wechsel in Master: `git checkout master`<br>
