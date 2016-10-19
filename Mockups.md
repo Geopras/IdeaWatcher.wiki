@@ -2,7 +2,7 @@
 ![Logo](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup logo.jpeg)
 
 ### Hauptseite
-![Mockup Hauptseite Container](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/hauptseite%20container.jpg)
+![Mockup Hauptseite Container](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup main page.jpg)
 
 ### Menüansicht
 [Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
