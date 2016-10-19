@@ -23,7 +23,6 @@ Menüpunkte
 	* meine Ideen
 	* followed Ideas (keine Ahnung wie man das in deutsch schreiben soll ^^)
 	* Profil löschen
-	* Einstellungen
 	* Ausloggen
 
 ![Hauptmenue Bild](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup hauptmenue.jpeg)
