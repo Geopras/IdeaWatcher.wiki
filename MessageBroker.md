@@ -13,7 +13,7 @@ Wir können den MessageBroker zum Beispiel für den Datenaustausch zwischen Back
 
 Fallbeispiel: Use Case Login
 
-Login ist ein Modul, welches aus mindestens Controller und einem UserInterfaceConnector besteht. Zweiteres kümmert sich um die Benutzeroberfläche. Im LContr. steckt auch Business-Logik, was soll passieren, wenn eine Nachricht vom MB eingeht.
+Wir haben ein Login-Modul, welches aus mindestens Controller und einem UserInterfaceConnector besteht. Zweiteres kümmert sich um die Benutzeroberfläche. Im LoginController steckt auch Business-Logik. Diese definiert, was passieren soll, wenn eine Nachricht vom MessageBroker eingeht.
 
 Zum Beispile füllen wir das LoginFenster aus und drücken einen Knopf im Login_view. login_view hat Methoden, mit denen auf die View zugegriffen werden kann. EventListener im Controller, wenn Event in View passiert --> Aufruf eines Events im Controller --> Daten übergeben.
 LContr. sendet DAten an Model (synchrone Methode) --> Model macht request draus --> sendet zurück an Controller. Controller ruft Publish am MB auf mit der Nachricht.
