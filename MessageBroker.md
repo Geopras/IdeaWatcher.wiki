@@ -5,7 +5,7 @@ Warum brauchen wir einen Messagebroker?
 - definiert Schnittstellen
 --> Single Response Prinzip --> jede KLasse sollte ein eigenes abgeschlossenes System sein
 
-MB ist wie eine Poststelle mit Eingang und Ausgang --> über Methode publish können Nachrichten an die Umwelt verschickt werden. MIt subscribe kann man sich für bestimmte Nachrichten registieren.
+MB ist wie eine Poststelle mit Eingang und Ausgang --> über Methode publish können Nachrichten an die Umwelt verschickt werden. MIt subscribe kann man sich mit bestimmter Methode für bestimmte Nachrichten registieren.
 Wir nutzen das z.B: für DAtenaustausch zwischen Backend und Frontend, z.B: Use Case Login
 
 Login ist ein Modul, welches aus mindestens Controller und einem UserInterfaceConnector besteht. Zweiteres kümmert sich um die Benutzeroberfläche. Im LContr. steckt auch Business-Logik, was soll passieren, wenn eine Nachricht vom MB eingeht.
@@ -13,4 +13,5 @@ Login ist ein Modul, welches aus mindestens Controller und einem UserInterfaceCo
 Zum Beispile füllen wir das LoginFenster aus und drücken einen Knopf im Login_view. login_view hat Methoden, mit denen auf die View zugegriffen werden kann. EventListener im Controller, wenn Event in View passiert --> Aufruf eines Events im Controller --> Daten übergeben.
 LContr. sendet DAten an Model (synchrone Methode) --> Model macht request draus --> sendet zurück an Controller. Controller ruft Publish am MB auf mit der Nachricht.
 Flo nutzt Bibliothek am LContr., welche zuständig ist, die Nachricht an Websocket Modul zu schicken --> das ist mit dem Backend verbunden und empfängt dessen Nachricht. Jetzt muss Nachricht an loginModul weiterverschickt werden. Dazu schickt das WS Modul die Nachricht an den MessageBroker (publish Methode) --> dieser schaut nach, wer sich am MessageBroker für diesen Nachrichtentyp angemeldet hat und schickt die Nachricht nacheinander an alle diese.
-
+Controller bekommt Nachricht mit der Methode, mit der er sich für den Nachrichtentyp registiert hatte --> 
+Methode wird ausgeführt.
