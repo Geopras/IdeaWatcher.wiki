@@ -4,4 +4,4 @@ Hier werden alle Ideen und Festlegungen für das Frontend festgehalten.
 * [Rollenkonzept](https://github.com/Geopras/IdeaWatcher/wiki/Rollen)
 * [Workflow Frontend](https://github.com/Geopras/IdeaWatcher/wiki/Workflow-Frontend)
 * [Hauptmenü](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
-* [MessageBrocker]
+* [MessageBroker](https://github.com/Geopras/IdeaWatcher/wiki/MessageBroker)
