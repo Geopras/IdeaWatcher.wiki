@@ -7,10 +7,13 @@ Mit folgenden GIT-Befehlen kann dies erreicht werden:
   * `git checkout -b dev`
 * Mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
   * `git branch`
+* den aktuellen Stand vom **dev**-Branch ziehen (immer bevor wieder gearbeitet wird!):
+  * `git pull`
+* Änderungen werden daraufhin eingecheckt:
+  * `git commit`
+* und in das GitHub-Repo gepusht:
+  * `git push`
 
-zum Pushen:<br>
-Wechsel in Master: `git checkout master`<br>
-`git pull`<br> --> wir holen uns den aktuellen Stand des masters
 `git rebase nameDesZweiges` --> unsere Änderungen werden mit dem Master abgeglichen<br>
 `git commit`<br>
 `git push`<br>
