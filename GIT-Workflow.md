@@ -2,6 +2,7 @@
 * In der Entwicklungsphase innerhalb eines Sprints soll nur im **dev**-Branch gearbeitet werden
 * Sobald am Ende des Sprints im Review die Änderungen getestet wurden, werden sie in den **master**-Branch übernommen
 * Der **master**-Branch soll möglichst nur den letzten, **funktionierenden Stand** beinhalten
+* Wenn testweise Dinge ausprobiert werden sollen, dann soll dies in einem eigenen Branch geschehen, der jedoch nicht auf GitHub gepusht werden soll
 
 *Mit folgenden GIT-Befehlen kann im __dev__-Branch gearbeitet werden:*
 * zuerst in den **dev**-Branch wechseln:
@@ -18,7 +19,14 @@
 *Sobald die Änderungen vom __dev__-Branch in den __master__-Branch übernommen werden sollen:*
 * erst in den **master**-Branch wechseln:
   * `git checkout -b master`
-* dann den **master**-Branch mit dem **dev**-Branch abgleichen:
+* dann den **master**-Branch mit dem **dev**-Branch abgleichen (damit 
   * `git rebase dev`
 * und den aktualisierten **master**-Branch in das GitHub-Repo pushen:
   * `git push`
+
+*Wenn etwas testweise ausprobiert werden soll:*
+* in einen lokalen **test**-Branch wechseln:
+  * `git checkout -b test`
+* wenn Änderungen aus dem **test**-Branch in den **dev**-Branch übernommen werden sollen, dann abgleichen:
+  * `git rebase dev`
+
