@@ -13,9 +13,10 @@ Wir können den MessageBroker zum Beispiel für den Datenaustausch zwischen Back
 
 Fallbeispiel: Use Case Login
 
-Wir haben ein Login-Modul, welches aus mindestens Controller und einem UserInterfaceConnector besteht. Zweiteres kümmert sich um die Benutzeroberfläche. Im LoginController steckt auch Business-Logik. Diese definiert, was passieren soll, wenn eine Nachricht vom MessageBroker eingeht.
+Wir haben ein Login-Modul, welches aus einem Controller, einer View und einem Model besteht. Im LoginController steckt auch Business-Logik. Diese definiert, was passieren soll, wenn eine Nachricht vom MessageBroker eingeht.
 
-Zum Beispile füllen wir das LoginFenster aus und drücken einen Knopf im Login_view. login_view hat Methoden, mit denen auf die View zugegriffen werden kann. EventListener im Controller, wenn Event in View passiert --> Aufruf eines Events im Controller --> Daten übergeben.
+Wir füllen die Felder der Login_view aus und drücken den Anmeldeknopf. Im Controller gibt es einen EventListener, der reagiert, wenn in der View ein Event ausgelöst wird. Die Daten der View werden dabei übergeben.
+
 LContr. sendet DAten an Model (synchrone Methode) --> Model macht request draus --> sendet zurück an Controller. Controller ruft Publish am MB auf mit der Nachricht.
 Flo nutzt Bibliothek am LContr., welche zuständig ist, die Nachricht an Websocket Modul zu schicken --> das ist mit dem Backend verbunden und empfängt dessen Nachricht. Jetzt muss Nachricht an loginModul weiterverschickt werden. Dazu schickt das WS Modul die Nachricht an den MessageBroker (publish Methode) --> dieser schaut nach, wer sich am MessageBroker für diesen Nachrichtentyp angemeldet hat und schickt die Nachricht nacheinander an alle diese.
 Controller bekommt Nachricht mit der Methode, mit der er sich für den Nachrichtentyp registiert hatte --> 
