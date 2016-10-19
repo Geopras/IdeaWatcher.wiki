@@ -38,4 +38,7 @@
   * `git rebase test`
 * und auf GitHub pushen:
   * `git push`
+* um Änderungen zu verwerfen, muss nur der **test**-Branch wieder mit dem **dev**-Branch abgeglichen werden:
+  * `git checkout -b test`
+  * `git rebase dev`
 
