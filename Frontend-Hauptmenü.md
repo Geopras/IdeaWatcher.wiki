@@ -26,4 +26,4 @@ Menüpunkte
 	* Einstellungen
 	* Ausloggen
 
-![Hauptmenue Bild](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/hauptmenue.jpeg)
+![Hauptmenue Bild](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup hauptmenue.jpeg)
