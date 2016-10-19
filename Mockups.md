@@ -7,6 +7,13 @@
 * gleiche Ansicht für Hot, Trending und Fresh
   => es werden nur jeweils andere Ideen geladen und angezeigt
 
+### Fusszeile
+<img src="https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup fusszeile" width="500">
+
+### Impressum
+* da würde ich sagen, machen wir es einfach so ähnlich, wie die BA
+* [http://www.ba-leipzig.de/service/impressum.html](http://www.ba-leipzig.de/service/impressum.html)
+
 ### Menüansicht
 [Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
 
