@@ -4,6 +4,9 @@
 ### Hauptseite
 ![Mockup Hauptseite](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup main page.jpeg)
 
+* gleiche Ansicht für Hot, Trending und Fresh
+  => es werden nur jeweils andere Ideen geladen und angezeigt
+
 ### Menüansicht
 [Menü Punkte](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
 
