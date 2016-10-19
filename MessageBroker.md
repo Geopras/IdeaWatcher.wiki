@@ -16,7 +16,7 @@ Flo nutzt Bibliothek am LContr., welche zuständig ist, die Nachricht an Websock
 Controller bekommt Nachricht mit der Methode, mit der er sich für den Nachrichtentyp registiert hatte --> 
 Methode wird ausgeführt.
 
-Aufbau MessageBroker: --> Liste
+Aufbau MessageBroker: --> Liste<br>
 ["loginResponse"
 * ->[ID des Subscribers, Methode, die aufgerufen wird]
 * ->[ID des Subscribers, Methode, die aufgerufen wird]
