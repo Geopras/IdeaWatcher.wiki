@@ -1,5 +1,5 @@
 ### Logo
-![Logo](https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup logo.jpeg)
+<img src="https://raw.githubusercontent.com/Geopras/IdeaWatcher/master/Doku/Bilder/mockup logo.jpeg" width="200">
 
 ### Hauptseite
 ![Mockup Hauptseite](https://github.com/Geopras/IdeaWatcher/blob/master/Doku/Bilder/mockup main page.jpeg)
