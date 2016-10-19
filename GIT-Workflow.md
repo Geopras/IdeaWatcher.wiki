@@ -1,10 +1,11 @@
-Master ist da, wir wollen lokal arbeiten:
-git checkout -b nameDesZweiges
-git branch --> aktueller Zweig ist grün markiert
+Master ist da, wir wollen lokal arbeiten:<br>
+git checkout -b nameDesZweiges<br>
+git branch --> aktueller Zweig ist grün markiert<br>
 
-zum Pushen:
-Wechsel in Master: git checkout master
-git pull
-git checkout nameDesZweiges
-git rebase master --> unsere Änderungen werden mit dem Master abgeglichen
-git push
+zum Pushen:<br>
+Wechsel in Master: git checkout master<br>
+git pull<br>
+git checkout nameDesZweiges<br>
+git rebase master --> unsere Änderungen werden mit dem Master abgeglichen<br>
+git commit<br>
+git push<br>
