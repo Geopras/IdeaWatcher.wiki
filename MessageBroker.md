@@ -1,3 +1,6 @@
+![Skizze Message Broker](https://raw.githubusercontent.com/Geopras/IdeaWatcher/dev/Doku/Bilder/doku%20skizze%20message%20broker.jpg)
+(wird noch durch UML-Diagramm ersetzt)
+
 ### Warum brauchen wir einen Messagebroker?
 * Entwurfsmuster, wie der Nachrichtenaustausch zwischen unabhängigen Modulen laufen kann
 * strukturiert Austausch von Daten zwischen Modulen
