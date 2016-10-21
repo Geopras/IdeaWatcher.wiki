@@ -1,3 +1,12 @@
+# Vorbereitung
+Um die im Folgenden beschriebenen Befehle ausführen zu können muss vorher folgendes erledigt werden:
+1. Installation von nodejs (gibt es hier: https://nodejs.org/dist/v6.9.1/)
+2. In deinem Projektverzeichnis mit der Konsole in das Verzeichnis Frontend/node wechseln
+   `cd ./Frontend/node`
+3. Gulp und die benötigten sonstigen Module installieren (auswahl erfolgt automatisch anhand der package.json)
+   `npm install`
+
+# Workflow
 Um das Arbeiten im Frontend besser organisieren zu können, wird oftmals ein Build System verwendet, um die einzelnen Teile der Webapplikation zusammenzusetzen.
 
 **HTML**:
