@@ -1,6 +1,6 @@
-![Skizze Message Broker](https://raw.githubusercontent.com/Geopras/IdeaWatcher/dev/Doku/Bilder/doku%20skizze%20message%20broker.jpg)
+![Skizze Message Broker](https://raw.githubusercontent.com/Geopras/IdeaWatcher/dev/Doku/Bilder/doku_sketch_message_broker.jpg)
 
-![UML Kommunikationsdiagramm für den UseCase Login](https://raw.githubusercontent.com/Geopras/IdeaWatcher/dev/Doku/Bilder/doku%20uml%20cd%20messagebroker%20login.jpg)
+![UML Kommunikationsdiagramm für den UseCase Login](https://raw.githubusercontent.com/Geopras/IdeaWatcher/dev/Doku/Bilder/doku_uml_cd_messagebroker_login.jpg)
 (UML Kommunikationsdiagramm für den UseCase Login)
 
 ### Warum brauchen wir einen Messagebroker?
