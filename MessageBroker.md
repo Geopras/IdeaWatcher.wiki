@@ -12,8 +12,6 @@ Wir können den MessageBroker zum Beispiel für den Datenaustausch zwischen Back
 
 ### Fallbeispiel: Use Case Login
 
-![Skizze Message Broker](https://raw.githubusercontent.com/Geopras/IdeaWatcher/dev/Doku/Bilder/doku_sketch_message_broker.jpg)
-
 Wir haben ein Login-Modul, welches aus einem Controller, einer View und einem Model besteht. Im LoginController steckt auch Business-Logik. Diese definiert, was passieren soll, wenn eine Nachricht vom MessageBroker eingeht.
 
 Wir füllen die Felder der Login_view aus und drücken den Anmeldeknopf. Im Controller gibt es einen EventListener, der reagiert, wenn in der View ein Event ausgelöst wird. Die Daten der View werden dabei übergeben.
