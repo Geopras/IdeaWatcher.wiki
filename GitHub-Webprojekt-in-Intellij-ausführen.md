@@ -1,5 +1,12 @@
 **Ziel:**
-- Es soll ein vorhandenes GitHub-Projekt als Java EE-Webprojekt WebSocket-Verbindung in Intellij auf dem lokalen Server über den Tomcat-Application Server ausgeführt werden 
+Es soll 
+- ein vorhandenes GitHub-Projekt 
+- als Java EE-Webprojekt 
+- mit WebSocket-Verbindung 
+- in Intellij
+- auf dem lokalen Server (localhost)
+- über den Tomcat-Application Server 
+ausgeführt werden 
 
 **Schritte:**
 
