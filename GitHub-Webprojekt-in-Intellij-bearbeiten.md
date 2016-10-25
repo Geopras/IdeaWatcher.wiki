@@ -1,5 +1,5 @@
 **Ziel:**
-- Es soll ein vorhandenes GitHub-Projekt als Java EE-Webprojekt mit Tomcat-Application Server und WebSocket-Verbindung in Intellij bearbeitet werden
+- Es soll ein vorhandenes GitHub-Projekt als Java EE-Webprojekt WebSocket-Verbindung in Intellij bearbeitet werden und auf einem Webserver mit Tomcat-Application Server ausführen 
 
 **Schritte:**
 
@@ -12,7 +12,15 @@
   * Projektmappe öffnen und mit rechter Maustaste auf den Projektordner klicken und **Add Framework Support** klicken
   * unter *Java EE* **Web Applications** und **WebSocket** anhaken
 3. Application Server (Tomcat) einrichten
-  * unter *File -> Project Structure -> Modules* das **Web Resource Directory** festlegen, das von der Haupt-URL (z.b. *http://localhost:8080/*) abgebildet wird, sodass eine Ressource, wie eine HTML-Datei ausgehend von diesem Pfad angezeigt werden kann
+  * unter *File -> Project Structure -> Modules* das **Web Resource Directory** vom Webserver festlegen, das von der Haupt-URL (z.b. *http://localhost:8080/*) abgebildet wird, sodass eine Ressource, wie eine HTML-Datei, ausgehend von diesem Pfad angezeigt werden kann
+4. Ausgabe WAR-Datei für den Tomcat-Server definieren
+  * damit der Tomcat-Server die Webanwendung erstellen und anzeigen kann, muss eine WAR-Datei erstellt werden
+  * dazu unter *File -> Project Structure -> Artifacts* auf das **+**-Symbol klicken und **Web Application: Archive -> <Projectname>: war exploded  ** auswählen
+  * das *Output Directory* ggf. ändern
+5. Run Configurations einrichten
+  * um die Anwendung auf dem Webserver im Tomcat-Application Server automatisch erstellen und im Browser ausführen zu lassen
+  * *Run -> Edit Configurations...* -> auf **+** links oben klicken und **Tomcat -> Local** auswählen
+  * im Tab *Server* kann der gewünschte Browser gewählt werden und die URL vom localhost mit dem relativen Pfad zur HTML-Datei angegeben werden
 
 
 
