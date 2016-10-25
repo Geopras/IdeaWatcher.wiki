@@ -12,5 +12,6 @@
 
 ### JavaScript
 [Standard JavaScript Style](http://www.w3schools.com/js/js_conventions.asp)
+
 Als Anführungsstriche in JS werden einfache, nicht doppelte Anführungsstriche verwendet.
 Bsp. var meinString = 'Hey Ho';
