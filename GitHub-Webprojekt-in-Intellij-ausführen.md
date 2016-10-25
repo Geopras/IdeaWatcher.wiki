@@ -22,7 +22,7 @@ ausgeführt werden
   * unter *File -> Project Structure -> Modules* das **Web Resource Directory** vom Webserver festlegen, das von der Haupt-URL (z.b. *http://localhost:8080/*) abgebildet wird, sodass eine Ressource, wie eine HTML-Datei, ausgehend von diesem Pfad angezeigt werden kann
 4. Ausgabe WAR-Datei für den Tomcat-Server definieren
   * damit der Tomcat-Server die Webanwendung erstellen und anzeigen kann, muss eine WAR-Datei erstellt werden
-  * dazu unter *File -> Project Structure -> Artifacts* auf das **+**-Symbol klicken und **Web Application: Archive -> <Projectname>: war exploded  ** auswählen
+  * dazu unter *File -> Project Structure -> Artifacts* auf das **+**-Symbol klicken und **Web Application: Archive -> <Projectname>: war exploded** auswählen
   * das *Output Directory* ggf. ändern
 5. Run Configurations einrichten
   * um die Anwendung auf dem Webserver im Tomcat-Application Server automatisch erstellen und im Browser ausführen zu lassen
