@@ -19,8 +19,10 @@
   * das *Output Directory* ggf. ändern
 5. Run Configurations einrichten
   * um die Anwendung auf dem Webserver im Tomcat-Application Server automatisch erstellen und im Browser ausführen zu lassen
-  * *Run -> Edit Configurations...* -> auf **+** links oben klicken und **Tomcat -> Local** auswählen
-  * im Tab *Server* kann der gewünschte Browser gewählt werden und die URL vom localhost mit dem relativen Pfad zur HTML-Datei angegeben werden
+  * *Run -> Edit Configurations...* -> auf **"+"** links oben klicken und **Tomcat -> Local** auswählen
+  * im Tab *Server* kann der gewünschte Browser gewählt werden und die URL vom localhost mit dem relativen Pfad (ausgehend vom Web Resource Directory siehe 3.) zur HTML-Datei angegeben werden (Bsp: *http://localhost:8080/index.html*)
+
+Jetzt kann die Webanwendung über den Run-Button erstellt und direkt im Browser ausgeführt werden.
 
 
 
