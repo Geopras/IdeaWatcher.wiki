@@ -29,7 +29,7 @@ ausgeführt werden
   * *Run -> Edit Configurations...* -> auf **"+"** links oben klicken und **Tomcat -> Local** auswählen
   * im Tab *Server* kann der gewünschte Browser gewählt werden und die URL vom localhost mit dem relativen Pfad (ausgehend vom Web Resource Directory siehe 3.) zur HTML-Datei angegeben werden (Bsp: *http://localhost:8080/index.html*)
   * im Tab *Deployment* kann der **Context Root** unter *Application Context* angeben
-  * wenn ein Context Root (z.B. */Projektname*) angegeben wurde, muss dieser im Tab *Server* in der URL zwischen der Server-URL und dem relativen Pfad eingefügt werden (z.B.: *http://localhost:8080/ContextRoot/index.html*)
+  * wenn ein Context Root (z.B. */Projektname*) angegeben wurde, muss dieser im Tab *Server* in der URL zwischen der Server-URL und dem relativen Pfad eingefügt werden (z.B.: *http://localhost:8080/Projektname/index.html*)
 
 Jetzt kann die Webanwendung über den Run-Button erstellt und direkt im Browser ausgeführt werden.
 
