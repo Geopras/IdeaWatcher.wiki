@@ -6,7 +6,7 @@ Dauer: ca. 2h (ca. bis 18 Uhr)
 
 1. André: Code Conventions (~10 min)
 
-2. Stefan: Profile View (~10 min)
+2. Stefan: Profile View (~10 min) -> Layout Views klären
 
 3. Georg: Projekt WebSocket-fähig machen (~15 min)
           Automatisches Build der HTML-, CSS- und Java-Dateien (~5 min)
