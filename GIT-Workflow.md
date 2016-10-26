@@ -43,3 +43,8 @@
   * `git checkout -b test`
   * `git rebase dev`
 
+*Hinweise zum Branch wechseln* 
+* Branch erstellen und in diesen wechseln:
+  * `git checkout -b neuer_branch`
+* in einen vorhandenen Branch wechseln:
+  * `git checkout neuer_branch`
