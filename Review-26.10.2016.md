@@ -56,6 +56,7 @@ Farbschema:
 
 ###Pflichtenheft:
 Fragen:
+
 1. Wieviele Ideen wollen wir anzeigen? Antwort: max. 10 Ideen pro Seite
 2. Ideen-Auswahl-Algorithmen? Antwort: wird im Planning in neuer Aufgabe definiert
 3. Antwort: Veröffentlichungsdatum nur benötigt
