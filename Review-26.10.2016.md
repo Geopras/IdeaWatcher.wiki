@@ -28,3 +28,6 @@ Dauer: ca. 2h (ca. bis 18 Uhr)
 TODO: 
 * Git rebase **master** mit **dev** Branch
 * Localization im nächsten Sprint angehen
+
+Festlegungen:
+* Profil-Ansicht 
