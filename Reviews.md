@@ -4,19 +4,27 @@ Hier werden die Reviews dokumentiert:
 
 Dauer: ca. 2h (ca. bis 18 Uhr)
 
-1. André: Code Conventions (~10 min)
+1. André: 
+* Code Conventions (~10 min)
 
-2. Stefan: Profile View (~10 min) -> Layout Views klären
+2. Stefan: 
+* Profile View (~10 min)
+* Layout Views klären
 
-3. Georg: Automatisches Build der HTML-, CSS- und Java-Dateien (~5 min)
-          Projekt WebSocket-fähig machen (~15 min)
+3. Georg: (~20 min)
+* Automatisches Build der HTML-, CSS- und Java-Dateien
+* Projekt WebSocket-fähig machen 
           
+4. Roland: (~20 min)
+* Datenbank einrichten mit Beispieldatensatz 
 
-4. Roland: Datenbank einrichten mit Beispieldatensatz (~20 min)
+5. Angela: (~30 min)
+* Pflichtenheft
+* Fragen klären 
 
-5. Angela: Pflichtenheft + Fragen klären (~30 min)
-
-6. Flo: Navigation (~30 min) -> eventuell erst nach dem Planning
+6. Flo: (~30 min)
+* Navigation
+* Codebeispiel (eventuell erst nach dem Planning)
 
 
 TODO: Git rebase **master** mit **dev** Branch
