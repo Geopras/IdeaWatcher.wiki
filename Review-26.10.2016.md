@@ -56,15 +56,13 @@ Farbschema:
 
 ###Pflichtenheft:
 Fragen:
-1) Wieviele Ideen wollen wir anzeigen? 
-Antwort: max. 10 Ideen pro Seite
-2) Ideen-Auswahl-Algorithmen?
-Antwort: wird im Planning in neuer Aufgabe definiert
-3) Antwort: Veröffentlichungsdatum nur benötigt
-4) Antwort: Admin nur Erweiterung
-5) Antwort: reine Filterfunktion, die nach Kategorien Hot/Fresh/Trending anzeigt
-6) Produktleistungen:
+1. Wieviele Ideen wollen wir anzeigen? Antwort: max. 10 Ideen pro Seite
+2. Ideen-Auswahl-Algorithmen? Antwort: wird im Planning in neuer Aufgabe definiert
+3. Antwort: Veröffentlichungsdatum nur benötigt
+4. Antwort: Admin nur Erweiterung
+5. Antwort: reine Filterfunktion, die nach Kategorien Hot/Fresh/Trending anzeigt
+6. Produktleistungen:
   * Listenanzeige in 500 ms
   * Stichpkt gleichzeitige Nutzung soll raus
-7) Qualitätsanforderungen: von oben nach unten
+7. Qualitätsanforderungen: von oben nach unten
   * wichtig, weniger wichtig, wichtig, wichtig, sehr wichtig, wichtig 
