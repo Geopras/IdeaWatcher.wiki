@@ -14,7 +14,7 @@ ausgeführt werden
   * URI des GitHub-Projekts und Logindaten angeben -> *Next*
   * branches wählen -> *Finish*
 2. Projekt vorbereiten
-  * *File -> New -> Dynamic Web Project
+  * *File -> New -> Dynamic Web Project*
   * *Project name:* Git Repository Name
   * UNCHECK *Use default location*
   * *Location:* den Pfad zum lokalen Git-Repository auswählen
