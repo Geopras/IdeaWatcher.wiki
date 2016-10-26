@@ -51,3 +51,4 @@ NoSQL + MongoDB:
 * Hierarchie der Daten -> innerhalb eines Dokumentes gibt es unter einer Daten-Eigenschaft ein weiteres Dokument, dass die zugehörigen Daten dieser Eigenschaft beinhaltet usw.
 * Connections müssen geschlossen werden, wenn sie nicht mehr benötigt werden
 * Java-Spring verwenden für die Verwaltung der Daten
+* für Roland: Daten vom Frontend werden im JSON-Format zum Backend geschickt, dort in Java-Objekte umgewandelt mit getter- und setter- Methoden, die der DatenManager abgreift und die Daten in die MongoDB schreibt bzw. die Javaobjekte ändert
