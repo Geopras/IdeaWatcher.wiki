@@ -20,21 +20,20 @@ ausgeführt werden
   * *Location:* den Pfad zum lokalen Git-Repository auswählen
   * *Target runtime* -> Apache Tomcat Version auswählen
   * Quellordner der Java-Dateien angeben (z.B. **src**) -> *Next* -> *Finish*
-3. Projekt erstellen
-  * Rechtsklick im *Project Explorer* auf das Projekt -> 
-
 3. Application Server (Tomcat) einrichten
-  * unter *File -> Project Structure -> Modules* das **Web Resource Directory** vom Webserver festlegen, das von der Haupt-URL (z.b. *http://localhost:8080/*) abgebildet wird, sodass eine Ressource, wie eine HTML-Datei, ausgehend von diesem Pfad angezeigt werden kann
-4. Ausgabe WAR-Datei für den Tomcat-Server definieren
-  * damit der Tomcat-Server die Webanwendung erstellen und anzeigen kann, muss eine WAR-Datei erstellt werden
-  * dazu unter *File -> Project Structure -> Artifacts* auf das **+**-Symbol klicken und **Web Application: Archive -> <Projectname>: war exploded** auswählen
-  * das *Output Directory* ggf. ändern
-5. Run Configurations einrichten
-  * um die Anwendung auf dem Webserver im Tomcat-Application Server automatisch erstellen und im Browser ausführen zu lassen
-  * *Run -> Edit Configurations...* -> auf **"+"** links oben klicken und **Tomcat -> Local** auswählen
-  * im Tab *Server* kann der gewünschte Browser gewählt werden und die URL vom localhost mit dem relativen Pfad (ausgehend vom Web Resource Directory siehe 3.) zur HTML-Datei angegeben werden (Bsp: *http://localhost:8080/index.html*)
+  * im Tab *Servers* den Tomcat Application Server auswählen
+  * Rechtsklick auf den hinzugefügten Server -> *Add and Remove* -> auszuführendes Projekt hinzufügen
+4. Hinweise zur Websocket-Verbindung
+  * zur Angabe der URL für die WebSocket-Verbindung muss der **Context Root** angegeben werden
+    * dazu Rechtsklick im *Project Explorer* auf das Projekt -> **Properties** -> **Web Project Settings**
+    * Wenn nicht beim Erstellen des Projekts anders angegeben, dann ist der Projektname der Context Root
+    * Wenn via JavaScript eine neue WebSocket-Verbindung erstellt wird (*new WebSocket(URL)*), dann muss der Context Root eingefügt werden: z.B.: **http://localhost:8080/<ContextRoot>/endPoint**
+5. Projekt erstellen
+  * alle Dateien zum Frontend erstellen
+  * Hauptmenü -> *Project -> Build Project*
 
-Jetzt kann die Webanwendung über den Run-Button erstellt und direkt im Browser ausgeführt werden.
+Im Tab *Servers* kann jetzt der Tomcat-Server gestartet werden und die HTML-Datei der auszuführenden Webanwendung im gewünschten Browser ausgeführt werden
+
 
 
 
