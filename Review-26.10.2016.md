@@ -2,8 +2,8 @@
 
 Dauer: ca. 2h (ca. bis 18 Uhr)
 
-1. André: 
-  * Code Conventions (~10 min)
+1. André: (~10 min)
+  * Code Conventions
 
 2. Stefan: 
   * Profile View (~10 min)
