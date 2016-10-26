@@ -25,9 +25,9 @@ ausgeführt werden
   * Rechtsklick auf den hinzugefügten Server -> *Add and Remove* -> auszuführendes Projekt hinzufügen
 4. Hinweise zur Websocket-Verbindung
   * zur Angabe der URL für die WebSocket-Verbindung muss der **Context Root** angegeben werden
-    * dazu Rechtsklick im *Project Explorer* auf das Projekt -> **Properties** -> **Web Project Settings**
-    * Wenn nicht beim Erstellen des Projekts anders angegeben, dann ist der Projektname der Context Root
-    * Wenn via JavaScript eine neue WebSocket-Verbindung erstellt wird (*new WebSocket(URL)*), dann muss der Context Root eingefügt werden: z.B.: **http://localhost:8080/ContextRoot/endPoint**
+  * dazu Rechtsklick im *Project Explorer* auf das Projekt -> **Properties** -> **Web Project Settings**
+  * Wenn nicht beim Erstellen des Projekts anders angegeben, dann ist der Projektname der Context Root
+  * Wenn via JavaScript eine neue WebSocket-Verbindung erstellt wird (*new WebSocket(URL)*), dann muss der Context Root eingefügt werden: z.B.: **http://localhost:8080/ContextRoot/endPoint**
 5. Projekt erstellen
   * alle Dateien zum Frontend erstellen
   * Hauptmenü -> *Project -> Build Project*
