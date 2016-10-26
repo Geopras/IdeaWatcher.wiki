@@ -40,3 +40,11 @@ Festlegungen:
 Farbschema:
 * so einfach wie möglich halten
 * Variablen für Farben verwenden
+
+Build-Script:
+* mit einem Befehl html, css, js erstellt und minimiert => Befehl: buildAll (siehe Wiki Frontend Workflow)
+
+WebSocket:
+* Verbindung wird beim laden des Bodys erstellt und läuft die ganze Zeit
+* Wiki: Other Topics - Github Webprojekt blabla => beschreibt das Einrichten der WebSocket Verbindung
+
