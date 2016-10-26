@@ -52,3 +52,13 @@ NoSQL + MongoDB:
 * Connections müssen geschlossen werden, wenn sie nicht mehr benötigt werden
 * Java-Spring verwenden für die Verwaltung der Daten
 * für Roland: Daten vom Frontend werden im JSON-Format zum Backend geschickt, dort in Java-Objekte umgewandelt mit getter- und setter- Methoden, die der DatenManager abgreift und die Daten in die MongoDB schreibt bzw. die Javaobjekte ändert
+
+Pflichtenheft:
+Fragen:
+1) Wieviele Ideen wollen wir anzeigen? 
+Antwort: max. 10 Ideen pro Seite
+2) Ideen-Auswahl-Algorithmen?
+Antwort: wird im Planning in neuer Aufgabe definiert
+3) Antwort: Veröffentlichungsdatum nur benötigt
+4) Antwort: Admin nur Erweiterung
+5) Antwort: reine Filterfunktion, die nach Kategorien Hot/Fresh/Trending anzeigt
