@@ -8,8 +8,9 @@ Dauer: ca. 2h (ca. bis 18 Uhr)
 
 2. Stefan: Profile View (~10 min) -> Layout Views klären
 
-3. Georg: Projekt WebSocket-fähig machen (~15 min)
-          Automatisches Build der HTML-, CSS- und Java-Dateien (~5 min)
+3. Georg: Automatisches Build der HTML-, CSS- und Java-Dateien (~5 min)
+          Projekt WebSocket-fähig machen (~15 min)
+          
 
 4. Roland: Datenbank einrichten mit Beispieldatensatz (~20 min)
 
