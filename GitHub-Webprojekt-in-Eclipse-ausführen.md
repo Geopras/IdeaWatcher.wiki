@@ -16,7 +16,7 @@ ausgeführt werden
 2. Projekt vorbereiten
   * *File -> New -> Dynamic Web Project*
   * *Project name:* Git Repository Name
-  * UNCHECK *Use default location*
+  * Haken entfernen *Use default location*
   * *Location:* den Pfad zum lokalen Git-Repository auswählen
   * *Target runtime* -> Apache Tomcat Version auswählen
   * Quellordner der Java-Dateien angeben (z.B. **src**) -> *Next* -> *Finish*
