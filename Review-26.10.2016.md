@@ -25,4 +25,6 @@ Dauer: ca. 2h (ca. bis 18 Uhr)
   * Codebeispiel (eventuell erst nach dem Planning)
 
 
-TODO: Git rebase **master** mit **dev** Branch
+TODO: 
+* Git rebase **master** mit **dev** Branch
+* Localization im nächsten Sprint angehen
