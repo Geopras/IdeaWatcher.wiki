@@ -50,3 +50,4 @@ NoSQL + MongoDB:
 * in NoSQL KEINE Relationalen Beziehungen zwischen Datenobjekten (keine Fremdschlüssel z.B.) -> zu jedem Datenobjekt gibt es zugehörige vollständige Unterdatenobjekte, die hierarchisch angeordnet sind
 * Hierarchie der Daten -> innerhalb eines Dokumentes gibt es unter einer Daten-Eigenschaft ein weiteres Dokument, dass die zugehörigen Daten dieser Eigenschaft beinhaltet usw.
 * Connections müssen geschlossen werden, wenn sie nicht mehr benötigt werden
+* Java-Spring verwenden für die Verwaltung der Daten
