@@ -16,3 +16,6 @@ Dauer: ca. 2h (ca. bis 18 Uhr)
 5. Angela: Pflichtenheft + Fragen klären (~30 min)
 
 6. Flo: Navigation (~30 min) -> eventuell erst nach dem Planning
+
+
+TODO: Git rebase **master** mit **dev** Branch
