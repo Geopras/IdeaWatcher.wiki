@@ -30,7 +30,7 @@ TODO:
 * Localization im nächsten Sprint angehen
 * Passwort verschlüsseln (als Hash)
 
-Festlegungen:
+###CSS-Grundsätze
 * Profil-Ansicht - Textfelder schmaler und entweder links oder zentriert (in profile-view.css gesetzt)
 * Größenangaben werden weder relativ noch absolut gesetzt
 * es sind CSS breakpoints möglich
@@ -39,14 +39,14 @@ Farbschema:
 * so einfach wie möglich halten
 * Variablen für Farben verwenden
 
-Build-Script:
+###Build-Script:
 * mit einem Befehl html, css, js erstellt und minimiert => Befehl: buildAll (siehe Wiki Frontend Workflow)
 
-WebSocket:
+###WebSocket:
 * Verbindung wird beim laden des Bodys erstellt und läuft die ganze Zeit
 * Wiki: Other Topics - Github Webprojekt blabla => beschreibt das Einrichten der WebSocket Verbindung
 
-NoSQL + MongoDB:
+###NoSQL + MongoDB:
 * über Maven automatisch installiert und aktualisiert
 * in NoSQL KEINE Relationalen Beziehungen zwischen Datenobjekten (keine Fremdschlüssel z.B.) -> zu jedem Datenobjekt gibt es zugehörige vollständige Unterdatenobjekte, die hierarchisch angeordnet sind
 * Hierarchie der Daten -> innerhalb eines Dokumentes gibt es unter einer Daten-Eigenschaft ein weiteres Dokument, dass die zugehörigen Daten dieser Eigenschaft beinhaltet usw.
@@ -54,7 +54,7 @@ NoSQL + MongoDB:
 * Java-Spring verwenden für die Verwaltung der Daten
 * für Roland: Daten vom Frontend werden im JSON-Format zum Backend geschickt, dort in Java-Objekte umgewandelt mit getter- und setter- Methoden, die der DatenManager abgreift und die Daten in die MongoDB schreibt bzw. die Javaobjekte ändert
 
-Pflichtenheft:
+###Pflichtenheft:
 Fragen:
 1) Wieviele Ideen wollen wir anzeigen? 
 Antwort: max. 10 Ideen pro Seite
