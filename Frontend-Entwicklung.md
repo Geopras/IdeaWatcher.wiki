@@ -5,4 +5,3 @@ Hier werden alle Ideen und Festlegungen für das Frontend festgehalten.
 * [Workflow Frontend](https://github.com/Geopras/IdeaWatcher/wiki/Workflow-Frontend)
 * [Hauptmenü](https://github.com/Geopras/IdeaWatcher/wiki/Frontend-Hauptmen%C3%BC)
 * [MessageBroker](https://github.com/Geopras/IdeaWatcher/wiki/MessageBroker)
-* [Layout der Views](https://github.com/Geopras/IdeaWatcher/wiki/Layout-der-Views)
