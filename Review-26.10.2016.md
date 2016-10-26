@@ -30,12 +30,9 @@ TODO:
 * Localization im nächsten Sprint angehen
 
 Festlegungen:
-* Profil-Ansicht 
-
-
+* Profil-Ansicht - Textfelder schmaler und entweder links oder zentriert (in profile-view.css gesetzt)
 * Größenangaben werden weder relativ noch absolut gesetzt
 * es sind CSS breakpoints möglich
-* Textfelder schmaler
 
 Farbschema:
 * so einfach wie möglich halten
