@@ -66,4 +66,5 @@ Antwort: wird im Planning in neuer Aufgabe definiert
 6) Produktleistungen:
   * Listenanzeige in 500 ms
   * Stichpkt gleichzeitige Nutzung soll raus
-7) Qualitätsanforderungen: siehe Screenshot 
+7) Qualitätsanforderungen: von oben nach unten
+  * wichtig, weniger wichtig, wichtig, wichtig, sehr wichtig, wichtig 
