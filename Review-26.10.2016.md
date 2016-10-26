@@ -28,6 +28,7 @@ Dauer: ca. 2h (ca. bis 18 Uhr)
 TODO: 
 * Git rebase **master** mit **dev** Branch
 * Localization im nächsten Sprint angehen
+* Passwort verschlüsseln (als Hash)
 
 Festlegungen:
 * Profil-Ansicht - Textfelder schmaler und entweder links oder zentriert (in profile-view.css gesetzt)
@@ -62,3 +63,7 @@ Antwort: wird im Planning in neuer Aufgabe definiert
 3) Antwort: Veröffentlichungsdatum nur benötigt
 4) Antwort: Admin nur Erweiterung
 5) Antwort: reine Filterfunktion, die nach Kategorien Hot/Fresh/Trending anzeigt
+6) Produktleistungen:
+  * Listenanzeige in 500 ms
+  * Stichpkt gleichzeitige Nutzung soll raus
+7) Qualitätsanforderungen: siehe Screenshot 
