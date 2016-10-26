@@ -16,3 +16,7 @@
 Als Anführungsstriche in JS werden einfache, nicht doppelte Anführungsstriche verwendet.
 
 Bsp. var meinString = 'Hey Ho';
+
+### Java
+[Standard Java Style](https://google.github.io/styleguide/javaguide.html)
+
