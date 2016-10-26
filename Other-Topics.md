@@ -3,3 +3,4 @@
 * [Style Guide](https://github.com/Geopras/IdeaWatcher/wiki/Style-Guide)
 * [GitHub-Webprojekt mit WebSocket über Tomcat in Eclipse ausführen](https://github.com/Geopras/IdeaWatcher/wiki/GitHub-Webprojekt-in-Eclipse-ausf%C3%BChren)
 * [GitHub-Webprojekt mit WebSocket über Tomcat in Intellij ausführen](https://github.com/Geopras/IdeaWatcher/wiki/GitHub-Webprojekt-in-Intellij-ausf%C3%BChren)
+* [Freie Bilder](https://github.com/Geopras/IdeaWatcher/wiki/Freie-Bilder)
