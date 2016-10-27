@@ -7,8 +7,10 @@
 * in **Intellij** kann der aktuelle Branch in der Fußleiste rechts unten kontrolliert und geändert werden (z.B. "Git: dev") -> nur die "Local Branches" sind von Interesse!
 
 *Mit folgenden GIT-Befehlen kann im __dev__-Branch gearbeitet werden:*
-* zuerst in den **dev**-Branch wechseln:
+* falls der dev-Branch noch nicht vorhanden ist:
   * `git checkout -b dev`
+* ansonsten nur in den **dev**-Branch wechseln:
+  * `git checkout dev`
 * mit folgendem Befehl kann geprüft werden, in welchem Branch man sich befindet:
   * `git branch`
 * den aktuellen Stand vom GitHub-Repository ziehen (immer bevor wieder gearbeitet wird!):
@@ -20,15 +22,17 @@
 
 *Sobald die Änderungen vom __dev__-Branch in den __master__-Branch übernommen werden sollen:*
 * erst in den **master**-Branch wechseln:
-  * `git checkout -b master`
+  * `git checkout master`
 * dann den **master**-Branch mit dem **dev**-Branch abgleichen
   * `git rebase dev`
 * und den aktualisierten **master**-Branch in das GitHub-Repo pushen:
   * `git push`
 
 *Wenn etwas testweise ausprobiert werden soll:*
-* in einen lokalen **test**-Branch wechseln:
+* wenn noch nicht vorhanden, neuen **test**-Branch anlegen:
   * `git checkout -b test`
+* ansonsten nur in den **test**-Branch wechseln:
+  * `git checkout test`
 * **test**-Branch mit **dev**-Branch abgleichen:
   * `git rebase dev`
 * Änderungen dort einchecken:
@@ -40,11 +44,5 @@
 * und auf GitHub pushen:
   * `git push`
 * um Änderungen zu verwerfen, muss nur der **test**-Branch wieder mit dem **dev**-Branch abgeglichen werden:
-  * `git checkout -b test`
+  * `git checkout test`
   * `git rebase dev`
-
-*Hinweise zum Branch wechseln* 
-* Branch erstellen und in diesen wechseln:
-  * `git checkout -b neuer_branch`
-* in einen vorhandenen Branch wechseln:
-  * `git checkout neuer_branch`
