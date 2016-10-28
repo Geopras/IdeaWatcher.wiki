@@ -1,8 +1,11 @@
 1. Motivation (Webseite zeigen)
-2. Projektmanagement (Methodik)
-3. Softwarearchitektur
+* Projektmanagement (Methodik)
+* Softwarearchitektur
  * Komponentendiagram (und Flo malt drin rum)
 * Frontend
 * Backend
 * DataManager
 * Zusammenfassung und Ausblick + Probleme
+
+Georg: 1 und 2
+Flo: 
