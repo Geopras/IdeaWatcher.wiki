@@ -8,4 +8,4 @@ Nur ein Vorschlag:
 * DataManager - Roland
 * Backend - André
 * Projektmanagement (Methodik) - Georg
-* Zusammenfassung und Ausblick + Probleme - Georg
+* Zusammenfassung und Ausblick + Probleme - Angela
