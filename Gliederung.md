@@ -1,4 +1,8 @@
-1. Motivation
+1. Motivation (Webseite zeigen)
 2. Projektmanagement (Methodik)
 3. Softwarearchitektur
- * Komponentendiagram
+ * Komponentendiagram (und Flo malt drin rum)
+* Frontend
+* Backend
+* DataManager
+* Zusammenfassung und Ausblick
