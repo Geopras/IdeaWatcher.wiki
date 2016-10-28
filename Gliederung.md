@@ -5,5 +5,5 @@
  * Navigation und Kommunikation (MessageBroker) - Flo
 * Frontend - 
 * Backend - 
-* DataManager - 
+* DataManager - Roland
 * Zusammenfassung und Ausblick + Probleme
