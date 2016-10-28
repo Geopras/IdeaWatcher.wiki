@@ -5,4 +5,4 @@
 * Frontend
 * Backend
 * DataManager
-* Zusammenfassung und Ausblick
+* Zusammenfassung und Ausblick + Probleme
