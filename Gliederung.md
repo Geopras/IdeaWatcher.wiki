@@ -1,3 +1,5 @@
+Nur ein Vorschlag:
+
 1. Motivation (Webseite zeigen) - Stefan
 * Softwarearchitektur - Flo
  * Komponentendiagram (und Flo malt drin rum)
