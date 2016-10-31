@@ -37,6 +37,8 @@
 ### Neue Idee erstellen
 <img src="https://github.com/Geopras/IdeaWatcher/blob/dev/Doku/Bilder/Mockup/mockup_create_new_idea.jpeg" width="500">
 * nur ein Beschreibungs-Textfeld -> kein short / long text -> Text wird auf der Hauptseite automatisch abgeschnitten und mit ... versehen
+* ein Auswahlfeld für eine Sprache sollte noch darin sein (damit könnten zukünftig nur Ideen in der Sprache
+angezeigt werden, die der Benutzer ausgewählt hat)
 
 ### Registrierungsansicht
 <img src="https://github.com/Geopras/IdeaWatcher/blob/dev/Doku/Bilder/Mockup/mockup_sign_up.jpg" width="300">
