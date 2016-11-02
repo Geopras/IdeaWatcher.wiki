@@ -9,7 +9,7 @@
 
 * damit *class* eindeutig von *id* unterscheidbar ist, beginnt bei *class* der Name mit einem Punkt, 
 * `<div id = ".viewName_specialIdentifier_controlName" >`
-* Bsp. Button in Profile-View: `<div id = "profileEdit_emailBlaBla_button" >`
+* Bsp. Button in Profile-View: `<div id = ".profileEdit_emailBlaBla_button" >`
 
 ### Variablennamen
 
