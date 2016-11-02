@@ -18,6 +18,3 @@
  * Bsp.: `class KlassenName`
 * Java: Methodennamen: camelCase
  * Bsp.: `void methodenName()`
-
-
-* camelCase (erster Buchstabe klein)
