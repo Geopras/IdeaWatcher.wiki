@@ -6,7 +6,7 @@
  * Bsp. *id* Label in Profile-View: `<div id = "profileEdit_emailBlaBla_label" >`
 * `<div class = "[viewName_]specialIdentifier_elementName" >`
  * Bsp. *class* für Profile-View: `<div class = "profileEdit_view" >`
-* `[viewName_]`bedeutet, dass der View-Name optional angegeben werden kann, wenn es sich um eine viewspezifische Klasse handelt
+* `[viewName_]`bedeutet, dass der View-Name optional angegeben werden kann, wenn es sich um eine viewspezifische Id oder Klasse handelt
 
 ### Variablennamen
 
