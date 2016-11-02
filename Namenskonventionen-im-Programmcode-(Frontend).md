@@ -1,7 +1,7 @@
 ##Namenskonventionen
 
 ###ID für Zugriff auf HTML-Element:
-* `id = "nameDerView_identifier_controlName"`
+* `<div id = "nameDerView_identifier_controlName" />`
 * Bsp. Label in Profile-View: `profileEdit_emailBlaBla_label`
  
 ### CLASS für Zugriff auf CSS 
