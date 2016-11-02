@@ -8,7 +8,7 @@
 ### CLASS für Klassifizierung von HTML-Elementen
 
 * `<div id = ".viewName_specialIdentifier_controlName" >`
-* Bsp. Label in Profile-View: `<div id = "profileEdit_emailBlaBla_button" >`
+* Bsp. Button in Profile-View: `<div id = "profileEdit_emailBlaBla_button" >`
 
 ### Variablennamen
 
