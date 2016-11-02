@@ -1,10 +1,23 @@
 ##Namenskonventionen
 
-###ID für Zugriff auf HTML-Element:
-* `<div id = "nameDerView_identifier_controlName" />`
-* Bsp. Label in Profile-View: `profileEdit_emailBlaBla_label`
+### ID für Zugriff auf HTML-Element:
+
+* `<div id = "viewName_specialIdentifier_controlName" >`
+* Bsp. Label in Profile-View: `<div id = "profileEdit_emailBlaBla_label" >`
  
-### CLASS für Zugriff auf CSS 
-  * wie bei ID nur mit einem Punkt davor - Bsp: .profileEdit_emailBla_label (nameDerView_identifier_controlName)
- * Container-Namen für div-Tags: profileEdit_view_div
- * sonst: camelCase (erster Buchstabe klein)
+### CLASS für Klassifizierung von HTML-Elementen
+
+* `<div id = ".viewName_specialIdentifier_controlName" >`
+* Bsp. Label in Profile-View: `<div id = "profileEdit_emailBlaBla_button" >`
+
+### Variablennamen
+
+* JavaScript, Less: camelCase
+ * Bsp.: `var irgendEinName`
+* Java: Klassennamen: CamelCase
+ * Bsp.: `class KlassenName`
+* Java: Methodennamen: camelCase
+ * Bsp.: `void methodenName()`
+
+
+* camelCase (erster Buchstabe klein)
