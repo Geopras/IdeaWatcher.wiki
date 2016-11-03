@@ -8,6 +8,6 @@ Ist dieses Installiert und der Apache Server eingeschalten, kann durch Eingabe v
 Unsere Seite aufgerufen und aktualisiert werden. Dafür muss unser Projekt mit allen benötigten Files und Resourcen aber an die richtige stelle im Apache ordner hinterlegt werden. Dies erfolgt durch die Anpassung im gulpfile. PROBLEM: personalisierung des gulpfiles -> unschön zum pushen.
 
 Tutorials gibt es auf Youtube und Google zu jedem System falls ihr es schonmal ausprobieren wollt.
-Ich lass mir noch was einfallen damit die Personalisierung wegfällt und wir es alle nutzen können und ohne bedenken pushen können.
+Ich lass mir noch was einfallen damit die Personalisierung wegfällt und wir es alle nutzen können und ohne bedenken pushen können. Dazu würde hier dann auch ein vernünftiges Totorial kommen.
 
 Zum ausprobieren: [XAMPP](https://www.apachefriends.org/de/index.html)
