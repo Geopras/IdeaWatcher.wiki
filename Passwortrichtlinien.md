@@ -5,4 +5,5 @@ https://wiki.selfhtml.org/wiki/Grundlagen/Sicherheit/sichere_Passwortwahl#Aufbau
 * Umlauten
 * Sonderzeichen
 * mindestens acht Zeichen lang sein.
+
 http://www.heise.de/forum/heise-Security/News-Kommentare/l-f-11-Jaehrige-erwuerfelt-und-verkauft-starke-Passphrasen/Wie-ein-Pfaelzer-ein-sicheres-Passwort-waehlt/posting-23852712/show/
