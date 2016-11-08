@@ -18,4 +18,4 @@
 * Apache Server neustarten
 * bei Aufruf von localhost/IdeaWatcher.html wird die Webseite aufgerufen
 
-### +++ vorzeitiger Draft da gulpfile etc angepasst werden muss +++
+### +++ vorzeitiger Draft +++
