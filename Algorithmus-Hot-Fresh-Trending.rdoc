@@ -29,19 +29,20 @@
     idea.hotRank:= likeRatio * hotRatingLikes + followRatio * hotRatingFollows + ageRatio * hotRatingAge;
     idea.trendingRank:= likeRatio * trendingRatingLikes + followRatio * trendingRatingFollows + ageRatio * trendingRatingAge;
  }
- 
-.
-.
-.
-.
-.
-.
-.
-.
-. 
+
+
 ------------------------------------------------------------------------------
-(alt, von Adré)
-= Algorithmus für Hot Fresh Trending
+ .
+ .
+ .
+ .
+ .
+ .
+ .
+ .
+ . 
+
+= alt, von Adré - vorbetrachtende Gedanken
 
 Was soll erreicht werden?
 * schnelle übersicht über relevante / gute Ideen
