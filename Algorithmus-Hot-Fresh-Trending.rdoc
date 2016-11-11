@@ -1,5 +1,5 @@
 
-((*Pseudocode*))
+= Pseudocode
 
 
  hotRatingLikes:= 0.5;
@@ -23,7 +23,7 @@
  }
 ------------------------------------------------------------------------------
 (alt, von Adré)
-((*Algorithmus für Hot Fresh Trending*))
+= Algorithmus für Hot Fresh Trending
 
 Was soll erreicht werden?
 * schnelle übersicht über relevante / gute Ideen
@@ -33,7 +33,7 @@ Was ist zu beachten
 * die Zeit -> Erstellungsdatum der Idee sowie das derzeitige Datum
 * Likes In einem gewissen Zeitraum (letzter Tag / Woche / Monat ...)
 
-((*Mögliche Umsetzung*))
+= Mögliche Umsetzung
 
 Evtl Filter
 * meist geliked ablolute
