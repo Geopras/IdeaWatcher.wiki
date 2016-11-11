@@ -8,7 +8,7 @@
  trendingRatingLikes:= 0.3;
  trendingRatingFollows:= 0.1;
  trendingRatingAge:= 0.6;
- <br>
+ 
  maxLikes:= MAX(ideas.numberLikes);
  maxFollows:= MAX(ideas.numberFollower);
  maxAge:= Date.Now - MIN(ideas.publishDate);
@@ -17,7 +17,7 @@
     likeRatio:= idea.numberLikes / maxLikes;
     followRatio:= idea.numberFollower / maxFollows;
     ageRatio:= (maxAge - (Date.Now - ideas.publishDate)) / maxAge;
-    <br>
+    
     idea.hotRank:= likeRatio * hotRatingLikes + followRatio * hotRatingFollows + ageRatio * hotRatingAge;
     idea.trendingRank:= likeRatio * trendingRatingLikes + followRatio * trendingRatingFollows + ageRatio * trendingRatingAge;
  }
