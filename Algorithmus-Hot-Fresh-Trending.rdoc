@@ -1,26 +1,26 @@
 
 ### Pseudocode
 
-hotRatingLikes:= 0.5;
-hotRatingFollows:= 0.3;
-hotRatingAge:= 0.2;
-trendingRatingLikes:= 0.3;
-trendingRatingFollows:= 0.1;
-trendingRatingAge:= 0.6;
 
-maxLikes:= MAX(ideas.numberLikes);
-maxFollows:= MAX(ideas.numberFollower);
-maxAge:= Date.Now - MIN(ideas.publishDate);
-
-for each idea in ideas{
-   likeRatio:= idea.numberLikes / maxLikes;
-   followRatio:= idea.numberFollower / maxFollows;
-   ageRatio:= (maxAge - (Date.Now - ideas.publishDate)) / maxAge;
-   <br>
-   idea.hotRank:= likeRatio * hotRatingLikes + followRatio * hotRatingFollows + ageRatio * hotRatingAge;
-   idea.trendingRank:= likeRatio * trendingRatingLikes + followRatio * trendingRatingFollows + ageRatio * trendingRatingAge;
-}
-
+ hotRatingLikes:= 0.5;
+ hotRatingFollows:= 0.3;
+ hotRatingAge:= 0.2;
+ trendingRatingLikes:= 0.3;
+ trendingRatingFollows:= 0.1;
+ trendingRatingAge:= 0.6;
+ <br>
+ maxLikes:= MAX(ideas.numberLikes);
+ maxFollows:= MAX(ideas.numberFollower);
+ maxAge:= Date.Now - MIN(ideas.publishDate);
+ 
+ for each idea in ideas{
+    likeRatio:= idea.numberLikes / maxLikes;
+    followRatio:= idea.numberFollower / maxFollows;
+    ageRatio:= (maxAge - (Date.Now - ideas.publishDate)) / maxAge;
+    <br>
+    idea.hotRank:= likeRatio * hotRatingLikes + followRatio * hotRatingFollows + ageRatio * hotRatingAge;
+    idea.trendingRank:= likeRatio * trendingRatingLikes + followRatio * trendingRatingFollows + ageRatio * trendingRatingAge;
+ }
 ------------------------------------------------------------------------------
 (alt, von Adré)
 ### Algorithmus für Hot Fresh Trending
