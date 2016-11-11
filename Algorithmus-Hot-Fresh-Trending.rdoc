@@ -8,6 +8,11 @@
 * Die Gewichtungen des Hot-Ratings bevorzugen Ideen mit vielen Likes und Follows, sorgen aber auch dafür, dass alte Ideen nicht ewig ganz oben stehen, indem das Alter mit 20% bestraft wird.
 * Die Gewichtungen des Trending-Ratings bevorzugen neue Ideen und gewichten die mit den meisten Likes und Follows von ihnen am höchsten.
 
+= Beispieldaten
+
+* der Algorithmus wurde mit einer großen Menge Zufallsdaten getestet
+* ein Libre Office Calc Dokument dazu ist hier zu finden: https://github.com/Geopras/IdeaWatcher/blob/dev/Doku/Dokumente/Algorithmen_Test.ods
+
 = Pseudocode
 
  hotRatingLikes:= 0.5;
