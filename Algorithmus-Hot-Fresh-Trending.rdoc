@@ -1,6 +1,14 @@
 
-= Pseudocode
+= Beschreibung
 
+* Die Rankings für Hot und Trending werden für jede Idee in den Feldern "hotRank" und "trendingRank" gespeichert.
+* Für die Fresh-Liste werden einfach die Ideen nach Datum sortiert beginnend mit der jüngsten Idee abgerufen.
+* Der Algorithmus vergleicht die Anzahl Likes einer Idee mit der Anzahl der Idee mit den meisten Likes. Gleiches gilt für Follower und Alter. Die Werte werden in einer "Ratio"-Variable zwischengespeichert. Das Ratio ist somit immer ein Wert zwischen 0 und 1. Die Werte bleiben damit vergleichbar.
+* Für die Berechnung des Hot und des Trending Ranks werden die Ratios nun mit den jeweiligen Gewichtungen multipliziert und mit einander summiert.
+* Die Gewichtungen des Hot-Ratings bevorzugen Ideen mit vielen Likes und Follows, sorgen aber auch dafür, dass alte Ideen nicht ewig ganz oben stehen, indem das Alter mit 20% bestraft wird.
+* Die Gewichtungen des Trending-Ratings bevorzugen neue Ideen und gewichten die mit den meisten Likes und Follows von ihnen am höchsten.
+
+= Pseudocode
 
  hotRatingLikes:= 0.5;
  hotRatingFollows:= 0.3;
