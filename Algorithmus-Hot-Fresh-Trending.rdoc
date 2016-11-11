@@ -29,7 +29,16 @@
     idea.hotRank:= likeRatio * hotRatingLikes + followRatio * hotRatingFollows + ageRatio * hotRatingAge;
     idea.trendingRank:= likeRatio * trendingRatingLikes + followRatio * trendingRatingFollows + ageRatio * trendingRatingAge;
  }
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
 ------------------------------------------------------------------------------
 (alt, von Adré)
 = Algorithmus für Hot Fresh Trending
