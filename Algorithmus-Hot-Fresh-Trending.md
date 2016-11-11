@@ -1,3 +1,7 @@
+
+
+------------------------------------------------------------------------------
+(alt, von Adré)
 ### Algorithmus für Hot Fresh Trending
 
 Was soll erreicht werden?
