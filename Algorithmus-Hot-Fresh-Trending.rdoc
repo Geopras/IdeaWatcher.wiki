@@ -13,7 +13,7 @@
  maxFollows:= MAX(ideas.numberFollower);
  maxAge:= Date.Now - MIN(ideas.publishDate);
  
- for each idea in ideas{
+ for (Idea idea:ideas){
     likeRatio:= idea.numberLikes / maxLikes;
     followRatio:= idea.numberFollower / maxFollows;
     ageRatio:= (maxAge - (Date.Now - ideas.publishDate)) / maxAge;
