@@ -10,10 +10,13 @@ Umstellen auf den IdeaWatcher:
 * Im Apache Ordner den Ordner conf öffnen (zu finden unter C:/(XAMPP)/Apache/conf)
 * dort die Datei httpd.conf anpassen
 * folgende Zeilen:
+
     DocumentRoot "C:/xampp/htdocs"
     <Directory "C:/xampp/htdocs">
+
 * diese kopieren und auskommentieren
 * die kopierten Zeilen wie folgt anpassen:
+
    DocumentRoot "C:/Pfad/zum/git/Repo/Ideawatcher/Frontend/dist/private"
    <Directory "C:/Pfad/zum/git/Repo/Ideawatcher/Frontend/dist/private">
 
