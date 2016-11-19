@@ -7,3 +7,4 @@ Hier werden alle Ideen und Festlegungen für das Frontend festgehalten.
 * [MessageBroker](https://github.com/Geopras/IdeaWatcher/wiki/MessageBroker)
 * [Namenskonventionen](https://github.com/Geopras/IdeaWatcher/wiki/Namenskonventionen-im-Programmcode)
 * [Apache Server](https://github.com/Geopras/IdeaWatcher/wiki/Apache-Server)
+* [SVG-Icons](http://iconmonstr.com/collections/)
