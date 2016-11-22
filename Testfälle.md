@@ -1,7 +1,6 @@
 Nr|Beschreibung|Status (noch offen, in Bearbeitung, succes)| Bemerkungen
 ---|---|---|---
-/T0010/| Anzeige von Ideen:
-Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Ka-
+/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Ka-
 tegorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.| | |
 /T0020/ Impressum anschauen:
 Ein Nutzer lässt sich das Impressum anzeigen.
