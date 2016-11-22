@@ -1,0 +1,1 @@
+- DataManager --> push ohne Datenbanken --> wir brauchen einen Defaultwert oder einen anderweitig einheitlichen Stand. Fehlermeldung: The constructor UserService() is undefined, The constructor IdeaService() is undefined
