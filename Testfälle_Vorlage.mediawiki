@@ -1,4 +1,4 @@
-<span style="color:#FF0000"> This text will be red </span>
+<span style="color:red"> This text will be red </span>
 
 Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
