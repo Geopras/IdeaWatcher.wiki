@@ -1,7 +1,8 @@
 Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
-/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|success | Testdaten sind noch nicht nach Kategorien sortiert --> keine Ahnung, ob Kategorien die richtigen Ideen ziehen|
-/T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |sucess | |
+/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|in progress | Testdaten sind noch nicht nach Kategorien sortiert --> keine Ahnung, ob Kategorien die richtigen Ideen ziehen|
+/T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |in progress | muss noch an eine andere Stelle gehängt werden --> Stefan schaut sich das an |
+/T0021/|Registrierung|sucess||
 /T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. |sucess |mit meinem eigenen Login |
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.|success | |
 /T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|open |erreiche die View grad noch nicht |
