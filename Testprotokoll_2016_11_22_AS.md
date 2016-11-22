@@ -10,9 +10,9 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.|open | |
 /T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|in progress |dringend Testdaten benötigt |
 /T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie aus der Liste wieder entfernt. |in progress | dringend Testdaten benötigt|
-/T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. | in progress|Kommentar kann annähernd gelöscht werden |
-/T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.| | |
-/T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
+/T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. | in progress|Kommentar kann annähernd gespeichert werden |
+/T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|in progress |profileEditView funktioniert, myIdeas und followedIdeas noch nicht |
+/T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | Änderungen möglich, leider funktioniert speichern nicht.|
 
 ** Wie kann der Nutzer seinen Kommentar wieder löschen?**<br>
 Vorschlag: IdeeDetailansicht --> Kommentarliste, eigene Kommentare mit klickbarem Kreuz
