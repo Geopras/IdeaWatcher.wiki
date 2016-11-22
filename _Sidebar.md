@@ -8,4 +8,4 @@
 * [Other Topics](https://github.com/Geopras/IdeaWatcher/wiki/Other-Topics)
 * [Reviews](https://github.com/Geopras/IdeaWatcher/wiki/Reviews)
 * [Solved Problems](https://github.com/Geopras/IdeaWatcher/wiki/Gel%C3%B6ste-Probleme)
-* [Testfälle]()
+* [Testfälle](https://github.com/Geopras/IdeaWatcher/wiki/Testfälle)
