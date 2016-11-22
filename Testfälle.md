@@ -6,14 +6,11 @@ Nr|Beschreibung|Status (noch offen, in Bearbeitung, succes)| Bemerkungen
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| | |
 /T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| | |
 /T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| | |
-/T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde
-die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| | |
+/T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| | |
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.| | |
-/T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung
-zurück wird auch die Anzahl der Bewertungen verringert.| | |
-/T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen. Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie
+/T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.| | |
+/T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie
 aus der Liste wieder entfernt. | | |
-/T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom
-Ersteller wieder gelöscht werden. | | |
+/T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. | | |
 /T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.| | |
 /T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
