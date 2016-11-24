@@ -1,1 +1,2 @@
-Hier werden alle Details zur Entwicklung der Datenverwaltung inklusive Datenspeicher festgehalten.
+* [Erzeugen von Beispieldaten](Erzeugen von Beispieldaten)
+
