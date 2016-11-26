@@ -1,4 +1,4 @@
-Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
+Nr|Beschreibung|Status (failed, progress, succes)| Bemerkungen
 ---|---|---|---
 /T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|progress|innerhalb der Ideenliste, wird beim scrollen (Mausrad) DB abgefragt |
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |succes | Impressum lässt sich von jeder Kategorie aufrufen|
