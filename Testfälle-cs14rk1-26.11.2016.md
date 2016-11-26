@@ -2,8 +2,8 @@ Nr|Beschreibung|Status (failed, progress, succes)| Bemerkungen
 ---|---|---|---
 /T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|progress|innerhalb der Ideenliste, wird beim scrollen (Mausrad) DB abgefragt |
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |succes | Impressum lässt sich von jeder Kategorie aufrufen|
-/T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. | | |
-/T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| | |
+/T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. |succes | es gibt kein Feedback |
+/T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.|succes |es gibt kein Feedback |
 /T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| | |
 /T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| | |
 /T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| | |
