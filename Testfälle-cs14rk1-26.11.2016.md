@@ -4,7 +4,7 @@ Nr|Beschreibung|Status (failed, progress, succes)| Bemerkungen
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |succes | Impressum lässt sich von jeder Kategorie aufrufen|
 /T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. |succes | es gibt kein Feedback |
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.|succes |es gibt kein Feedback |
-/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| | |
+/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|progress/failed | wird ein Text geschrieben und man verlässt den Textarea und wechselt zurück, ist das Feld leer|
 /T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| | |
 /T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| | |
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.| | |
