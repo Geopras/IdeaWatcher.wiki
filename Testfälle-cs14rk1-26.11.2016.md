@@ -1,6 +1,6 @@
 Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
-/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|Test | |
+/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|progress|innerhalb der Ideenliste, wird beim scrollen (Mausrad) DB abgefragt |
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. | | |
 /T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. | | |
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| | |
