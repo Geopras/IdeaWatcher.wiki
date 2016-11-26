@@ -11,6 +11,6 @@ Nr|Beschreibung|Status (failed, progress, succes)| Bemerkungen
 /T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|success | |
 /T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie aus der Liste wieder entfernt. | failed| Ideen die markiert werden, werden nicht in der eigenen Liste aufgeführt|
 /T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. |success |Kommentar erstellen und Löschen(eigene Iddeen) OK |
-/T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.| | |
-/T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
+/T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|success | |
+/T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.|success | |
 /T0140/ |Allgemeines Verhalten der Webseite: Interaktionen mit der Seite und Browser| failed | Ist mann innerhalb einer Rubrik und refresht (Browser) die Seite, dann Fehlermedlung "Objekt nicht gefunden" -> kann nicht einfach geändert werden, muss im WebServer konfigureiret werden, wird nicht mehr gefixt!// Logo sollte Startseite aufrufen -> keine Funktion |
