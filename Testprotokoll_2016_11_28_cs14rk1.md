@@ -1,7 +1,7 @@
 Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
 /T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|open |Ideen aus der Kategorienregister werden nicht angzeigt, wenn ein user sich in der Ansicht myIdeas befindet |
-/T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. | | |
+/T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |success | |
 /T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. | | |
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| | |
 /T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| | |
