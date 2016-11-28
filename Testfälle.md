@@ -3,4 +3,4 @@
 [Testprotokoll_2016_11_26] (https://github.com/Geopras/IdeaWatcher/wiki/Testf%C3%A4lle-cs14rk1-26.11.2016)<br>
 [Testprotokoll_2016_11_28_AS](https://github.com/Geopras/IdeaWatcher/wiki/2016_11_28_AS)<br>
 [Testprotokoll_2016_11_28_SL](Testprotokoll_2016_11_28_SL)<br>
-[Testprotokoll_2016_11_28_AS](https://github.com/Geopras/IdeaWatcher/wiki/Testprotokoll_2016_11_28_cs14rk1)<br>
+[Testprotokoll_2016_11_28_cs14rk1](https://github.com/Geopras/IdeaWatcher/wiki/Testprotokoll_2016_11_28_cs14rk1)<br>
