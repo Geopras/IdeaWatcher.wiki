@@ -5,7 +5,9 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |success| |
 => a)|nicht angemeldet|success|---
 => b)|mit angemeldetem User|success|---
-/T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. |success| |
+/T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. |open| |
+=> a)|anmelden, aktuelle View (Impressum, Hot-List) springt auf Hot-List, Likes, Follows werden angezeigt|success|---
+=> b)|anmelden, abmelden, erneut anmelden => Login Maske wurde nicht geleert => jemand anderes könnte sich an dem Rechner Zugriff zu dem Login des Users verschaffen|failed|---
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.|success| |
 => a)|aktuelle View (Hot-List) wird aktualisiert, likes/follows nicht mehr angezeigt, User-Menü ändert sich und zeigt wieder Login/SignUp|success|---
 /T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| in progress | anlegen ja, veröffentlichen nein|
