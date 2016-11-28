@@ -6,7 +6,6 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => c)|angemeldet, von allen erreichbaren Views können Hot,Fresh,Trending und die Kategorien erreich werden - außer! von createdIdeas und followedIdeas aus können die Kategorien nicht aufgerufen werden|failed|---
 => d)|egal, angemeldet oder abgemeldet - Nachladen von Ideen beim scrollen in funktioniert in Fresh,Trending - und dort auch bei den Kategorien. Es werden immer 10 Ideen nachgeladen, bis das Ender der Liste erreicht ist. Aber es funktioniert nicht in HOT! wenn man die Liste bis ans Ende scrollt, werden immer die letzte oder die letzten beiden Ideen nachgeladen - bis ins unendliche. Gilt auch für die Hot-Kategorien.|failed|---
 => e)|Filterung nach Kategorien scheint zu funktionieren - es werden bei jeder Kategorie unterschiedliche Ideen angezeigt.Die jeweils erste Idee habe ich in der Mongo-DB gesucht und die Kategorie passte zum Filter. Die Kategorien enthalten deutlich weniger Ideen als die kompletten Listen (passt!). Die Kategorien lassen sich nach Hot,Fresh und Trending sortieren.|success|---
-=> f)|
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |success|aber mit offenem nice-to-have|
 => a)|nicht angemeldet|success|---
 => b)|mit angemeldetem User|success|---
