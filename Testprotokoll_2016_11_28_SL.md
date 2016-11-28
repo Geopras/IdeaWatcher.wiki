@@ -2,6 +2,7 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
 /T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.| | |
 => a)|---|---|---
+=> b)|Ideenliste => Favorit Icon (Stern) hat beim Hovern den Finger, obwohl man in der Ideenliste nicht bewerten kann|open|---
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |success| |
 => a)|nicht angemeldet|success|---
 => b)|mit angemeldetem User|success|---
