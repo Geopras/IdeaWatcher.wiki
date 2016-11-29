@@ -45,7 +45,16 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| success | |
 => a) |alle Eingabefelder verändert, abgemeldet, wieder angemeldet - Werte bleiben verändert| success | |
 => b) |Feld Erlaube Kontaktieren auf ture gesetzt => meine Ideen gecheckt - IdeaDetails => Kontakt möglich. Wert auf false gesetzt => wieder gecheckt => IdeaDetails Kontakt nicht möglich| success | |
-/Z0010/ |(Z für Zusatz) Lokalisierung: sämtliche Views müssen sich in deutsch und englisch lokaliseren lassen|open| |
+/Z0010/ |(Z für Zusatz) Lokalisierung: sämtliche Views müssen sich in deutsch und englisch lokaliseren lassen|success| |
+=> a) | Hot,Fresh,Trending,Kategorien|success|
+=> b) | Impressum|success|
+=> c) | Anmeldung|nice-to-have|anmelden = userSession in englisch? na von mir aus
+=> d) | Registrierung|success|
+=> e) | MainMenu und ProfilMenu|success|
+=> f) | MyIdeas|success|
+=> g) | FollowedIdeas|success|
+=> h) | Profil|success|
+=> i) | CreateIdea / EditIdea|nice-to-have|vielleicht die Button-Breite fix machen, damit das beim Ändern der Sprache nicht umspringt, aber ist nicht so wichtig
 /Z0020/ | Main-Menu |open| |
 => a) |Hot,Fresh,Trending - aktuell angezeigte View farblich markiert| failed | beim Wechseln der Sprache verliert der blau markierte Button für die angezeigte View seine Farbe #177|
 => b) |Responsität des Menüs| nice-to-have | Kategorien- und User-Dropdown zeigen den Finger bei Hover in der Wurzel, Obwohl die Wurzel keine Funktion hat #178 |
