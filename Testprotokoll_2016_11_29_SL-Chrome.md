@@ -35,3 +35,5 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /Z0020/ | Main-Menu |open| |
 => a) |Hot,Fresh,Trending - aktuell angezeigte View farblich markiert| failed | beim Wechseln der Sprache verliert der blau markierte Button für die angezeigte View seine Farbe #177|
 => b) |Responsität des Menüs| nice-to-have | Kategorien- und User-Dropdown zeigen den Finger bei Hover in der Wurzel, Obwohl die Wurzel keine Funktion hat #178 |
+/Z0030/ | Registrierung |open| |
+=> b) | |  |  |
