@@ -14,8 +14,11 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => a)|anmelden, aktuelle View (Impressum, Hot-List) springt auf Hot-List, Likes, Follows werden angezeigt|success|
 => b)|anmelden, abmelden, erneut anmelden => Login Maske wird geleert |success|
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| success | |
-=> a)|aktuelle View (Hot-List) wird aktualisiert, likes/follows nicht mehr angezeigt, User-Menü ändert sich und zeigt wieder Login/SignUp||
+=> a)|aktuelle View (Hot-List) wird aktualisiert, likes/follows nicht mehr angezeigt, User-Menü ändert sich und zeigt wieder Login/SignUp|success|
 /T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|  | |
+=> a)|Speichern, nicht veröffentlichen => taucht nicht in Fresh-Liste auf|success|
+=> b)|veröffentlichen => taucht in Fresh-Liste auf (nach maximal 30 Sekunden)|success|
+=> c)|nach dem Veröffentlichen ist der Button nicht mehr verfügbar|success|
 /T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| | |
 /T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| |Idee kann trotz Bewertung noch verändert werden #172 |
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.|  | letzte Idee wird zwar aus Backend gelöscht, aber Frontend aktualisiert die View nicht #173 |
