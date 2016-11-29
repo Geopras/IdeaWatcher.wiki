@@ -15,7 +15,7 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => b)|anmelden, abmelden, erneut anmelden => Login Maske wurde nicht geleert => jemand anderes könnte sich an dem Rechner Zugriff zu dem Login des Users verschaffen|failed|wurde gefixt, siehe Task 157
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.|success| |
 => a)|aktuelle View (Hot-List) wird aktualisiert, likes/follows nicht mehr angezeigt, User-Menü ändert sich und zeigt wieder Login/SignUp|success|---
-/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| in progress | anlegen ja, veröffentlichen nein|
+/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.| in progress | anlegen ja, veröffentlichen ja|
 /T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| | |
 /T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| | |
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.| | |
