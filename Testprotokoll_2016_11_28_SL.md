@@ -27,7 +27,7 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => a)|Idee kommentiert: angemeldet. Eine Idee aus der Hot-List aufgerufen. Einen Kommentar erstellt. Der Kommentar taucht nun ganz oben in der Liste auf. Er wird korrekt mit Datum und Löschsymbol angezeigt. Abgemeldet und Idee wieder aufgerufen - Löschsymbol wird nicht mehr angezeigt.|success|---
 => b)|Idee kommentiert: Wenn man in einem Kommentar Zeilenumbrüche erzeugt, dann werden diese bei der Darstellung ignoriert. Der Text wird hintereinander ausgegeben.|nice-to-have|Kommentare wie eingegeben darstellen.
 => c)|Kommentar gelöscht: Kommentar erstellt, abgemeldet, wieder angemeldet. kommentar gelöscht => Kommentar verschwindet. Zurück zur Hot-Seite, wieder die Idee aufgerufen. Kommentar bleibt verschwunden. Frischen Kommentar angelegt und sofort gelöscht => funktioniert.|success|---
-=> d)|nicht angemeldet, IdeaDetails geöffnet, Kommentar eingegeben - Kommentar wird nicht gesetzt => richtig|nice-to-have|bei nicht angemeldet die Eingabefelder für Kommentare nicht anzeigen
+=> d)|nicht angemeldet, IdeaDetails geöffnet, Kommentar eingegeben - Kommentar wird nicht gesetzt => richtig|nice-to-have|bei nicht angemeldet die Eingabefelder für Kommentare nicht anzeigen --> behoben durch Bassbiene, 29.11.
 /T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|success| |
 => a)|angemeldet, die Seiten Profil, followedIdeas und createdIdeas sind alle sowohl aus dem Torso-Dropdown, als auch über das Profil-Submenü erreichbar. In beiden fällen werden die Submenü-Buttons korrekt farblich markiert.|success|---
 /T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
