@@ -31,3 +31,5 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|| |
 => a)|angemeldet, die Seiten Profil, followedIdeas und createdIdeas sind alle sowohl aus dem Torso-Dropdown, als auch über das Profil-Submenü erreichbar. In beiden Fällen werden die Submenü-Buttons korrekt farblich markiert.||
 /T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
+/Z0010/ |(Z für Zusatz) Lokalisierung: sämtliche Views müssen sich in deutsch und englisch lokaliseren lassen|open| |
+=> a) |Hot,Fresh,Trending, Kategorien| failed | beim Wechseln der Sprache verliert der blau markierte Button für die angezeigte View seine Farbe |
