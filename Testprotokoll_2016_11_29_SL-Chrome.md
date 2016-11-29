@@ -27,10 +27,14 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.| open |  |
 => a)|Idee löschen - wird aus Meine Ideen View und DB entfernt |success|
 => b)|Rufe schnell danach Ideenliste auf (z.B. Fresh bei neuer Idee) (bevor sich Snapshot aktualisiert hat) |failed| IdeaManager möchte Daten von gelöschter Idee aus Datenbank holen, schlägt Fehl, Frontend zeigt Fehlermeldung ohne Text. Nach ein paar Sekunden warten kann man die Liste dann anzeigen nach erneutem Klick. #183
-/T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|| 
-=> a)|nicht angemeldet: Bewertung ist nicht möglich und Maus wird nicht zum Pointer| | Maus ist auch im abgemeldeten Zustand noch Pointer, wenn Nutzer vorher mal angemeldet war #160 --> behoben
-/T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie aus der Liste wieder entfernt. || 
-=> a)|nicht angemeldet: Folgen ist nicht möglich und bei Hover über Stern wird Maus nicht zum Finger| | Maus ist auch im abgemeldeten Zustand noch Pointer, wenn Nutzer vorher mal angemeldet war #160 --> behoben
+/T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|success|aber mit offenem nice-to-have 
+=> a)|Idee kann geliked werden, Like kann zurückgenommen werden - Like-Zähler ändert sich| success |
+=> b)|nicht angemeldet: Bewertung ist nicht möglich und Maus wird nicht zum Pointer (auch nicht, wenn man vorher angemeldet war und sich wieder abgemeldet hat)| success |
+=> c)|Ich kann eigene Idee nicht liken| nice-to-have | Maus wird noch zum Pointer, obwohl Bewertung nicht möglich ist #184
+/T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie aus der Liste wieder entfernt. |success|aber mit offenem nice-to-have 
+=> a)|Idee kann gefollowed werden, Follow kann zurückgenommen werden - Follow-Zähler ändert sich| success |
+=> b)|nicht angemeldet: Follow ist nicht möglich und Maus wird nicht zum Pointer (auch nicht, wenn man vorher angemeldet war und sich wieder abgemeldet hat)| success |
+=> c)|Ich kann eigene Idee nicht followen| nice-to-have | Maus wird noch zum Pointer, obwohl Follow nicht möglich ist #184
 /T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. ||
 => a)|Idee kommentiert: angemeldet. Eine Idee aus der Hot-List aufgerufen. Einen Kommentar erstellt. Der Kommentar taucht nun ganz oben in der Liste auf. Er wird korrekt mit Datum und Löschsymbol angezeigt. Abgemeldet und Idee wieder aufgerufen - Löschsymbol wird nicht mehr angezeigt.||
 => b)|Idee kommentiert: Wenn man in einem Kommentar Zeilenumbrüche erzeugt, dann werden diese bei der Darstellung ignoriert. Der Text wird hintereinander ausgegeben.||Text so darstellen, wie Nutzer ihn eingegeben hat.
