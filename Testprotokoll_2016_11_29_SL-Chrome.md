@@ -35,14 +35,16 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => a)|Idee kann gefollowed werden, Follow kann zurückgenommen werden - Follow-Zähler ändert sich| success |
 => b)|nicht angemeldet: Follow ist nicht möglich und Maus wird nicht zum Pointer (auch nicht, wenn man vorher angemeldet war und sich wieder abgemeldet hat)| success |
 => c)|Ich kann eigene Idee nicht followen| nice-to-have | Maus wird noch zum Pointer, obwohl Follow nicht möglich ist #184
-/T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. ||
-=> a)|Idee kommentiert: angemeldet. Eine Idee aus der Hot-List aufgerufen. Einen Kommentar erstellt. Der Kommentar taucht nun ganz oben in der Liste auf. Er wird korrekt mit Datum und Löschsymbol angezeigt. Abgemeldet und Idee wieder aufgerufen - Löschsymbol wird nicht mehr angezeigt.||
-=> b)|Idee kommentiert: Wenn man in einem Kommentar Zeilenumbrüche erzeugt, dann werden diese bei der Darstellung ignoriert. Der Text wird hintereinander ausgegeben.||Text so darstellen, wie Nutzer ihn eingegeben hat.
+/T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. |open|
+=> a)|Idee kommentiert: angemeldet. Eine Idee aus der Hot-List aufgerufen. Einen Kommentar erstellt. Der Kommentar taucht nun ganz oben in der Liste auf. Er wird korrekt mit Datum und Löschsymbol angezeigt. Abgemeldet und Idee wieder aufgerufen - Löschsymbol wird nicht mehr angezeigt.|success|
+=> b)|Idee kommentiert: Wenn man in einem Kommentar Zeilenumbrüche erzeugt, dann werden diese bei der Darstellung ignoriert. Der Text wird hintereinander ausgegeben.|failed|Zeilenumbrüche werden nun dargestellt, aber unumgebrochener Text wird in einer ewig langen Zeile ausgegeben #176
 => c)|Kommentar gelöscht: Kommentar erstellt, abgemeldet, wieder angemeldet. kommentar gelöscht => Kommentar verschwindet. Zurück zur Hot-Seite, wieder die Idee aufgerufen. Kommentar bleibt verschwunden. Frischen Kommentar angelegt und sofort gelöscht.| |
-=> d)|anmelden, abmelden, IdeaDetails geöffnet, Feld zum eingeben von Kommentar erscheint nicht||
-/T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|| |
-=> a)|angemeldet, die Seiten Profil, followedIdeas und createdIdeas sind alle sowohl aus dem Torso-Dropdown, als auch über das Profil-Submenü erreichbar. In beiden Fällen werden die Submenü-Buttons korrekt farblich markiert.||
-/T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
+=> d)|anmelden, abmelden, IdeaDetails geöffnet, Feld zum eingeben von Kommentar erscheint nicht|success|
+/T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|success| |
+=> a)|angemeldet, die Seiten Profil, followedIdeas und createdIdeas sind alle sowohl aus dem Torso-Dropdown, als auch über das Profil-Submenü erreichbar. In beiden Fällen werden die Submenü-Buttons korrekt farblich markiert.|success|
+/T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| success | |
+=> a) |alle Eingabefelder verändert, abgemeldet, wieder angemeldet - Werte bleiben verändert| success | |
+=> b) |Feld Erlaube Kontaktieren auf ture gesetzt => meine Ideen gecheckt - IdeaDetails => Kontakt möglich. Wert auf false gesetzt => wieder gecheckt => IdeaDetails Kontakt nicht möglich| success | |
 /Z0010/ |(Z für Zusatz) Lokalisierung: sämtliche Views müssen sich in deutsch und englisch lokaliseren lassen|open| |
 /Z0020/ | Main-Menu |open| |
 => a) |Hot,Fresh,Trending - aktuell angezeigte View farblich markiert| failed | beim Wechseln der Sprache verliert der blau markierte Button für die angezeigte View seine Farbe #177|
