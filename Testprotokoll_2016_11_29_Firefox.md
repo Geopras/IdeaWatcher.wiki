@@ -1,7 +1,7 @@
 Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
-/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.|| |
-=> a)|nicht angemeldet, von allen erreichbaren Views aus, können Hot,Fresh,Trending und die Kategorien erreicht werden||
+/T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.| open | |
+=> a)|nicht angemeldet, von allen erreichbaren Views aus, können Hot,Fresh,Trending und die Kategorien erreicht werden|failed| funktioniert nicht von myIdeas und followedIdeas aus
 => b)|Ideenliste => Favorit Icon (Stern) hat beim Hovern nur den Finger, wenn Nutzer Idee bewerten darf||
 => c)|angemeldet, von allen erreichbaren Views können Hot,Fresh,Trending und die Kategorien erreich werden, auch von createdIdeas und followedIdeas aus||
 => d)|egal, angemeldet oder abgemeldet - Nachladen von Ideen beim scrollen in funktioniert in Hot, Fresh, Trending - und dort auch bei den Kategorien. Es werden immer 10 Ideen nachgeladen, bis das Ender der Liste erreicht ist. ||
