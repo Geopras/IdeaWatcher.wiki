@@ -15,7 +15,7 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => b)|anmelden, abmelden, erneut anmelden => Login Maske wird geleert |success|
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| success | |
 => a)|aktuelle View (Hot-List) wird aktualisiert, likes/follows nicht mehr angezeigt, User-Menü ändert sich und zeigt wieder Login/SignUp|success|
-/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|  | success |
+/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|  success | |
 => a)|Speichern, nicht veröffentlichen => taucht nicht in Fresh-Liste auf|success|
 => b)|nach dem Veröffentlichen ist der Button nicht mehr verfügbar|success|
 => c)|veröffentlichen ohne vorher zu speichern|success|
