@@ -43,3 +43,5 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => b) | Passwortrichtlinien umgesetzt | success |  |
 => c) | Registrierung und anschließendes Login | success |  |
 => d) | Registrieren, Abmelden, Erneut Registrieren | failed | Regstrierung-Maske nicht geleert |
+/Z9999/ | nicht Kategoriesierbare allgemeine Fehler - können nach Fix im nächsten Protokoll gelöscht werden und müssen nicht immer wieder getestet werden| open |
+=> a) | angemeldet, myIdeas => Idee angeklickt => Mülleimer in IdeaDetails hat bei Hover keinen Finger #182 | failed|  |
