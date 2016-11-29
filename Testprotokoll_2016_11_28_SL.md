@@ -20,14 +20,14 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| | |
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.| | |
 /T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|open| |
-=> a)|nicht angemeldet: Bewertung ist nicht möglich aber bei Hover über Glübirne wird Maus zum Finger|failed|behoben durch Bassbiene, 29.11.
+=> a)|nicht angemeldet: Bewertung ist nicht möglich aber bei Hover über Glübirne wird Maus zum Finger|failed|behoben durch Bassbiene, 29.11. #160
 /T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie aus der Liste wieder entfernt. |open| |
-=> a)|nicht angemeldet: Folgen ist nicht möglich aber bei Hover über Stern wird Maus zum Finger|failed|behoben durch Bassbiene 29.11.
+=> a)|nicht angemeldet: Folgen ist nicht möglich aber bei Hover über Stern wird Maus zum Finger|failed|behoben durch Bassbiene 29.11. #160
 /T0110/ |Idee kommentieren und Kommentar löschen : Ein angemeldeter Benutzer kann eine veröffentlichte Idee kommentieren. Der Kommentar wird in der Detailansicht der Idee angezeigt. Der Kommentar kann vom Ersteller wieder gelöscht werden. |success|mit offenem nice-to-have bug/feature/whatever|
 => a)|Idee kommentiert: angemeldet. Eine Idee aus der Hot-List aufgerufen. Einen Kommentar erstellt. Der Kommentar taucht nun ganz oben in der Liste auf. Er wird korrekt mit Datum und Löschsymbol angezeigt. Abgemeldet und Idee wieder aufgerufen - Löschsymbol wird nicht mehr angezeigt.|success|---
 => b)|Idee kommentiert: Wenn man in einem Kommentar Zeilenumbrüche erzeugt, dann werden diese bei der Darstellung ignoriert. Der Text wird hintereinander ausgegeben.|nice-to-have|Kommentare wie eingegeben darstellen.
 => c)|Kommentar gelöscht: Kommentar erstellt, abgemeldet, wieder angemeldet. kommentar gelöscht => Kommentar verschwindet. Zurück zur Hot-Seite, wieder die Idee aufgerufen. Kommentar bleibt verschwunden. Frischen Kommentar angelegt und sofort gelöscht => funktioniert.|success|---
-=> d)|nicht angemeldet, IdeaDetails geöffnet, Kommentar eingegeben - Kommentar wird nicht gesetzt => richtig|nice-to-have|bei nicht angemeldet die Eingabefelder für Kommentare nicht anzeigen --> behoben durch Bassbiene, 29.11.
+=> d)|nicht angemeldet, IdeaDetails geöffnet, Kommentar eingegeben - Kommentar wird nicht gesetzt => richtig|nice-to-have|bei nicht angemeldet die Eingabefelder für Kommentare nicht anzeigen --> behoben durch Bassbiene, 29.11. #161
 /T0120/ |Eigenes Profil anzeigen: Ein Benutzer kann sein eigenes Profil ansehen.|success| |
 => a)|angemeldet, die Seiten Profil, followedIdeas und createdIdeas sind alle sowohl aus dem Torso-Dropdown, als auch über das Profil-Submenü erreichbar. In beiden fällen werden die Submenü-Buttons korrekt farblich markiert.|success|---
 /T0130/ |Benutzerdaten editieren: Ein Benutzer ändert die Angaben in seinem Profil, wie Nachname oder Vorname.| | |
