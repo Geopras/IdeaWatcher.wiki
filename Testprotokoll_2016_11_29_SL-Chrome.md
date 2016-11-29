@@ -2,9 +2,9 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 ---|---|---|---
 /T0010/| Anzeige von Ideen: Ein Nutzer kann sich Ideen gelistet nach Hot, Trending, Fresh oder nach einer Kategorie anzeigen lassen, wenn er den entsprechenden Menüpunkt auswählt.| open | |
 => a)|nicht angemeldet, von allen erreichbaren Views aus, können Hot,Fresh,Trending und die Kategorien erreicht werden|success| 
-=> b)|Ideenliste => Favorit Icon (Stern) hat beim Hovern nur den Finger, wenn Nutzer Idee bewerten darf||
+=> b)|Ideenliste => Favorit Icon (Stern) hat beim Hovern nur den Finger, wenn Nutzer Idee bewerten darf|success|
 => c)|angemeldet, von allen erreichbaren Views können Hot,Fresh,Trending und die Kategorien erreich werden, auch von createdIdeas und followedIdeas aus| failed | anmelden => Trending-Ideas aufrufen => Profil-Dropdown => MyIdeas => Kategorie Dropdwon => Kategorie wählen => Anzeige = Hot Ideas von Kategorie XY, aber Trending ist oben blau markiert #179
-=> d)|egal, angemeldet oder abgemeldet - Nachladen von Ideen beim scrollen in funktioniert in Hot, Fresh, Trending - und dort auch bei den Kategorien. Es werden immer 10 Ideen nachgeladen, bis das Ender der Liste erreicht ist. || Listen laden keine Ideen nach #170 --> wird für den Prototyp so belassen.
+=> d)|egal, angemeldet oder abgemeldet - Nachladen von Ideen beim scrollen in funktioniert in Hot, Fresh, Trending - und dort auch bei den Kategorien. Es werden immer 10 Ideen nachgeladen, bis das Ender der Liste erreicht ist. | failed | Hot Liste läd ganz am Ende einen Block mit 5 aufeinanderfolgenden Ideen 2 mal hintereinander. Danach folgen dann noch 2 einzelne Ideen. Alle anderen Listen funktionieren
 => e)|Filterung nach Kategorien scheint zu funktionieren - es werden bei jeder Kategorie unterschiedliche Ideen angezeigt.Die jeweils erste Idee habe ich in der Mongo-DB gesucht und die Kategorie passte zum Filter. Die Kategorien enthalten deutlich weniger Ideen als die kompletten Listen (passt!). Die Kategorien lassen sich nach Hot,Fresh und Trending sortieren.||
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |  |
 => a)|nicht angemeldet||
