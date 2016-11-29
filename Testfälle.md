@@ -4,4 +4,5 @@
 [Testprotokoll_2016_11_28_AS](https://github.com/Geopras/IdeaWatcher/wiki/2016_11_28_AS)<br>
 [Testprotokoll_2016_11_28_SL](Testprotokoll_2016_11_28_SL)<br>
 [Testprotokoll_2016_11_28_cs14rk1](https://github.com/Geopras/IdeaWatcher/wiki/Testprotokoll_2016_11_28_cs14rk1)<br>
-[Testprotokoll_2016_11_29_Firefox](https://github.com/Geopras/IdeaWatcher/wiki/Testprotokoll_2016_11_29_Firefox)
+[Testprotokoll_2016_11_29_Firefox](https://github.com/Geopras/IdeaWatcher/wiki/Testprotokoll_2016_11_29_Firefox)<br>
+[Testprotokoll_2016_11_29_SL-Chrome](Testprotokoll_2016_11_29_SL-Chrome)<br>
