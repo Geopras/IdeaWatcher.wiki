@@ -15,14 +15,14 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => b)|anmelden, abmelden, erneut anmelden => Login Maske wird geleert |success|
 /T0040/ |Logout: Ein angemeldeter Benutzer meldet sich erfolgreich ab.| success | |
 => a)|aktuelle View (Hot-List) wird aktualisiert, likes/follows nicht mehr angezeigt, User-Menü ändert sich und zeigt wieder Login/SignUp|success|
-/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|  | |
+/T0050/ |Idee anlegen und veröffentlichen: Ein angemeldeter Benutzer legt eine neue Idee an und veröffentlicht sie.|  | success |
 => a)|Speichern, nicht veröffentlichen => taucht nicht in Fresh-Liste auf|success|
+=> b)|nach dem Veröffentlichen ist der Button nicht mehr verfügbar|success|
+=> c)|veröffentlichen ohne vorher zu speichern|success|
+=> d)|Label für Publish-Date passt sich je nach nur gespeichert/veröffentlicht an|success|
+/T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| success | |
+=> a)|nicht veröffentlichte Idee taucht nicht in Fresh-Liste auf|success|
 => b)|veröffentlichen => taucht in Fresh-Liste auf (nach maximal 30 Sekunden)|success|
-=> c)|nach dem Veröffentlichen ist der Button nicht mehr verfügbar|success|
-=> d)|veröffentlichen ohne vorher zu speichern|success|
-=> e)|Label für Publish-Date passt sich je nach nur gespeichert/veröffentlicht an|success|
-=> f)|nicht veröffentlichte Idee taucht nicht in Fresh-Liste auf|success|
-/T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| | |
 /T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| |Idee kann trotz Bewertung noch verändert werden #172 |
 /T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.|  | letzte Idee wird zwar aus Backend gelöscht, aber Frontend aktualisiert die View nicht #173 |
 /T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|| 
