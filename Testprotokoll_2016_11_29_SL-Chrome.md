@@ -23,8 +23,10 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0060/ |Sichtbarkeit von Idee: Eine unveröffentlichte Idee ist für andere Nutzer unsichtbar. Eine veröffentlichte Idee ist dagegen sichtbar.| success | |
 => a)|nicht veröffentlichte Idee taucht nicht in Fresh-Liste auf|success|
 => b)|veröffentlichen => taucht in Fresh-Liste auf (nach maximal 30 Sekunden)|success|
-/T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist, kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| |Idee kann trotz Bewertung noch verändert werden #172 |
-/T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.|  | letzte Idee wird zwar aus Backend gelöscht, aber Frontend aktualisiert die View nicht #173 |
+/T0070/ |Idee ändern: Eine Idee, die veröffentlicht, aber nicht bewertet ist (like, follow), kann geändert werden. Wurde die Idee bereits bewertet ist eine Änderung nicht mehr möglich.| failed |Idee kann trotz Bewertung noch verändert werden #172 |
+/T0080/ |Idee löschen: Eine Idee kann jederzeit gelöscht werden.| open |  |
+=> a)|Idee löschen - wird aus Meine Ideen View und DB entfernt |success|
+=> b)|Rufe schnell danach Ideenliste auf (z.B. Fresh bei neuer Idee) (bevor sich Snapshot aktualisiert hat) |failed| IdeaManager möchte Daten von gelöschter Idee aus Datenbank holen, schlägt Fehl, Frontend zeigt Fehlermeldung ohne Text. Nach ein paar Sekunden warten kann man die Liste dann anzeigen nach erneutem Klick. #183
 /T0090/| Idee bewerten und Bewertung zurücknehmen: Ein angemeldeter Benutzer kann eine veröffentlichte Idee bewerten. Die Anzahl der Bewertungen wird für diese Idee hochgezählt. Nimmt der Nutzer die Bewertung zurück wird auch die Anzahl der Bewertungen verringert.|| 
 => a)|nicht angemeldet: Bewertung ist nicht möglich und Maus wird nicht zum Pointer| | Maus ist auch im abgemeldeten Zustand noch Pointer, wenn Nutzer vorher mal angemeldet war #160 --> behoben
 /T0100/| Idee folgen und aufhören zu folgen: Ein angemeldeter Benutzer kann einer veröffentlichten Idee folgen.  Dann wird sie in ihn seiner Liste verfolgter Ideen angezeigt. Wenn er aufhört ihr zu folgen, wird sie aus der Liste wieder entfernt. || 
