@@ -9,7 +9,7 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. |success|
 => a)|nicht angemeldet|success|---
 => b)|mit angemeldetem User|success|---
-=> c)|Impressum öffnet sich immer korrekt
+=> c)|Impressum öffnet sich immer korrekt |success|---
 /T0030/| Login: Ein registrierter Benutzer meldet sich erfolgreich an. |open| |
 => a)|anmelden, aktuelle View (Impressum, Hot-List) springt auf Hot-List, Likes, Follows werden angezeigt|success|---
 => b)|anmelden, abmelden, erneut anmelden => Login Maske wurde nicht geleert => jemand anderes könnte sich an dem Rechner Zugriff zu dem Login des Users verschaffen|failed|---
