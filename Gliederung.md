@@ -11,12 +11,18 @@ Nur ein Vorschlag:
 * Zusammenfassung und Ausblick + Probleme - Angela
 
 
-Vortrag 1 (André, Flo, Stefan)
-1) Einführung (Stefan)
-   => Motivation
-   => Ideenlisten zeigen
-2) Ranking-Algo (Stefan)
-   (Präsi-Beispieldaten - manuell erzeugt)
-
+# Vortrag 1 (André, Flo, Stefan)
+1. Einführung (Stefan)
+   * Motivation - Hervorheben kein Framework! Web-Application, Singelpage-Application
+   * Ideenlisten zeigen
+2. Ranking-Algo (Stefan)
+   * (Präsi-Beispieldaten - manuell erzeugt)
+3. Deployment-Diagramm (Flo)
+4. Kommunikationsdiagramm (Flo)
+   * Kommunikation zwischen Komponenten
+5. Navigation (André)
+   * Menüleiste
+6. Lokalisation (André)
+   *SwitchButton
 
 Vortrag 2 (Angela, Roland, Georg)
