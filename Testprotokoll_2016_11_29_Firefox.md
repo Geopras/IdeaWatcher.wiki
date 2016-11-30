@@ -4,7 +4,7 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 => a)|nicht angemeldet, von allen erreichbaren Views aus, können Hot,Fresh,Trending und die Kategorien erreicht werden|success| 
 => b)|Ideenliste => Favorit Icon (Stern) hat beim Hovern nur den Finger, wenn Nutzer Idee bewerten darf|success|
 => c)|angemeldet, von allen erreichbaren Views können Hot,Fresh,Trending und die Kategorien erreich werden, auch von createdIdeas und followedIdeas aus|success | #168, gefixt
-=> d)|egal, angemeldet oder abgemeldet - Nachladen von Ideen beim scrollen in funktioniert in Hot, Fresh, Trending - und dort auch bei den Kategorien. Es werden immer 10 Ideen nachgeladen, bis das Ender der Liste erreicht ist. |failed| Listen laden keine Ideen nach #170 --> wird für den Prototyp so belassen.
+=> d)|egal, angemeldet oder abgemeldet - Nachladen von Ideen beim scrollen in funktioniert in Hot, Fresh, Trending - und dort auch bei den Kategorien. Es werden immer 10 Ideen nachgeladen, bis das Ender der Liste erreicht ist. |success| #170 gefixt.
 => e)|Filterung nach Kategorien scheint zu funktionieren - es werden bei jeder Kategorie unterschiedliche Ideen angezeigt.Die jeweils erste Idee habe ich in der Mongo-DB gesucht und die Kategorie passte zum Filter. Die Kategorien enthalten deutlich weniger Ideen als die kompletten Listen (passt!). Die Kategorien lassen sich nach Hot,Fresh und Trending sortieren.|success|
 /T0020/| Impressum anschauen: Ein Nutzer lässt sich das Impressum anzeigen. | success |
 => a)|nicht angemeldet|success|
