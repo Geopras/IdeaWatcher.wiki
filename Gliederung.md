@@ -23,7 +23,7 @@ Nur ein Vorschlag:
 5. Navigation (André)
    * Menüleiste
 6. Lokalisation (André)
-   *SwitchButton
+   * SwitchButton
 
 # Vortrag 2 (Angela, Roland, Georg)
 1. Websocket / RequestManager (Georg)
