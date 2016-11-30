@@ -9,3 +9,14 @@ Nur ein Vorschlag:
 * Backend - André
 * Projektmanagement (Methodik) - Georg
 * Zusammenfassung und Ausblick + Probleme - Angela
+
+
+Vortrag 1 (André, Flo, Stefan)
+1) Einführung (Stefan)
+   => Motivation
+   => Ideenlisten zeigen
+2) Ranking-Algo (Stefan)
+   (Präsi-Beispieldaten - manuell erzeugt)
+
+
+Vortrag 2 (Angela, Roland, Georg)
