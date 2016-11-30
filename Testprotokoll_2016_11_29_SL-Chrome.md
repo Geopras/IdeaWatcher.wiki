@@ -58,10 +58,10 @@ Nr|Beschreibung|Status (open, progress, succes)| Bemerkungen
 /Z0020/ | Main-Menu |open| |
 => a) |Hot,Fresh,Trending - aktuell angezeigte View farblich markiert| failed | beim Wechseln der Sprache verliert der blau markierte Button für die angezeigte View seine Farbe #177|
 => b) |Responsität des Menüs| nice-to-have | Kategorien- und User-Dropdown zeigen den Finger bei Hover in der Wurzel, Obwohl die Wurzel keine Funktion hat #178 |
-/Z0030/ | Registrierung |open| |
+/Z0030/ | Registrierung |success| |
 => a) | Registrierungsversuch mit vorhandenem Username oder vorhandener Mail-Adresse muss fehlschlagen | success |  |
 => b) | Passwortrichtlinien umgesetzt | success |  |
 => c) | Registrierung und anschließendes Login | success |  |
-=> d) | Registrieren, Abmelden, Erneut Registrieren | failed | Regstrierung-Maske nicht geleert |
+=> d) | Registrieren, Abmelden, Erneut Registrieren | success | Regstrierung-Maske nicht geleert -> gefixt #181 |
 /Z9999/ | nicht Kategoriesierbare allgemeine Fehler - können nach Fix im nächsten Protokoll gelöscht werden und müssen nicht immer wieder getestet werden| open |
 => a) | angemeldet, myIdeas => Idee angeklickt => Mülleimer in IdeaDetails hat bei Hover keinen Finger #182 | failed|  |
