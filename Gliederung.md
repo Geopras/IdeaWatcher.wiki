@@ -25,4 +25,14 @@ Nur ein Vorschlag:
 6. Lokalisation (André)
    *SwitchButton
 
-Vortrag 2 (Angela, Roland, Georg)
+# Vortrag 2 (Angela, Roland, Georg)
+1. Websocket / RequestManager (Georg)
+2. Workflows (Georg)
+   * Interfaces für DM => Überleitung auf Roland
+3. DataManager (Roland) 
+   * Services
+4. MongoDB (Roland)
+5. Projektmanagement (Angela)
+6. Aufgetretene Problem (Angela)
+7. Fazit (Angela)
+   * was haben wir gelernt?
