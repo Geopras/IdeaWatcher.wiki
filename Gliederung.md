@@ -1,7 +1,7 @@
 
 # Vortrag 1 (André, Flo, Stefan)
 1. Einführung (Stefan)
-   * Motivation - Hervorheben kein Framework! Web-Application, Singelpage-Application
+   * Motivation - Hervorheben kein Framework! Web-Application, Singlepage-Application
    * WebApp aus Anwendersicht
 2. Ranking-Algo (Stefan)
    * (Präsi-Beispieldaten - manuell erzeugt)
