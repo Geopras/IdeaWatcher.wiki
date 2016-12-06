@@ -10,6 +10,7 @@
    * Kommunikation zwischen Komponenten
 5. Navigation (André)
    * Menüleiste
+   * Idee erstellen
 6. Lokalisation (André)
    * SwitchButton
 
